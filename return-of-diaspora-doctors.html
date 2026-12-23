@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>The Return of Diaspora Doctors · Cevito Wilson | Tresor Health</title>
+<meta name="description" content="The Return of Diaspora Doctors: revolutionizing African healthcare with ICT and AI. Published by Johns Hopkins University Press."/>
+<link rel="canonical" href="https://tresor-health.com/return-of-diaspora-doctors.html"/>
+<meta property="og:title" content="The Return of Diaspora Doctors · Cevito Wilson"/>
+<meta property="og:description" content="Revolutionizing African Healthcare with ICT and AI. Published by Johns Hopkins University Press."/>
+<meta property="og:type" content="book"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet"/>
+<style>
+:root{
+--vert:#1a3a2a;--vert-m:#2d5a3d;--vert-c:#4a8c5c;--vert-p:#e8f2ec;
+--or:#c9a84c;--or-c:#e8c97a;--creme:#f5f0e8;--blanc:#fdfaf4;
+--texte:#1a2818;--doux:#4a5e44;--border:rgba(26,58,42,.1);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;background:var(--blanc);color:var(--texte);overflow-x:hidden;}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:1rem 3rem;background:rgba(26,58,42,.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(201,168,76,.2);}
+.logo{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:600;color:var(--or-c);letter-spacing:.04em;text-decoration:none;}
+.logo span{color:rgba(255,255,255,.7);font-weight:300;}
+.nav-links{display:flex;align-items:center;gap:2rem;}
+.nav-link{color:rgba(255,255,255,.6);font-size:.78rem;text-decoration:none;letter-spacing:.08em;text-transform:uppercase;transition:color .3s;}
+.nav-link:hover,.nav-link.active{color:var(--or-c);}
+.nav-auth{display:flex;align-items:center;gap:.8rem;}
+.lang-switch{display:flex;align-items:center;gap:.2rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:2rem;padding:.25rem;}
+.lang-btn{background:transparent;border:none;color:rgba(255,255,255,.5);padding:.35rem .75rem;border-radius:2rem;font-size:.72rem;font-weight:600;cursor:pointer;font-family:'DM Sans',sans-serif;transition:all .3s;letter-spacing:.05em;}
+.lang-btn.active{background:var(--or);color:var(--vert);}
+.lang-btn:hover:not(.active){color:var(--or-c);}
+.btn-connexion{background:transparent;border:1px solid rgba(255,255,255,.3);color:rgba(255,255,255,.8);padding:.5rem 1.2rem;border-radius:2rem;font-size:.78rem;font-weight:500;cursor:pointer;font-family:'DM Sans',sans-serif;transition:all .3s;text-decoration:none;}
+.btn-connexion:hover{border-color:var(--or-c);color:var(--or-c);}
+
+.hero{min-height:100vh;background:var(--vert);position:relative;display:flex;align-items:center;overflow:hidden;}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 60% 80% at 70% 50%,rgba(74,140,92,.18) 0%,transparent 70%),radial-gradient(ellipse 40% 60% at 20% 80%,rgba(201,168,76,.1) 0%,transparent 60%);}
+.hero-dots{position:absolute;inset:0;background-image:radial-gradient(circle,rgba(201,168,76,.06) 1px,transparent 1px);background-size:30px 30px;}
+.hero-image-right{position:absolute;right:0;top:0;bottom:0;width:50%;background-image:url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=85');background-size:cover;background-position:center;z-index:1;opacity:.95;}
+.hero-image-right::before{content:'';position:absolute;left:0;top:0;bottom:0;width:200px;background:linear-gradient(to right,var(--vert),transparent);z-index:2;}
+.hero-image-right::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(26,58,42,.35) 0%,rgba(26,58,42,.15) 50%,rgba(201,168,76,.1) 100%);z-index:1;}
+.hero-content{position:relative;z-index:2;padding:0 3rem;max-width:800px;animation:fadeUp .9s ease both;}
+.hero-tag{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--or-c);font-weight:600;margin-bottom:1.2rem;display:flex;align-items:center;gap:.6rem;}
+.hero-tag::before{content:'';width:24px;height:1px;background:var(--or-c);}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.8rem,5.5vw,5rem);line-height:1.05;font-weight:300;color:#fff;margin-bottom:1.5rem;}
+h1 em{font-style:italic;color:var(--or-c);}
+.hero-sub{font-size:1.1rem;color:rgba(255,255,255,.85);line-height:1.8;max-width:600px;margin-bottom:3rem;font-weight:300;}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap;}
+.btn-primary{background:var(--or);color:var(--vert);padding:.9rem 2.2rem;border-radius:3rem;font-weight:600;font-size:.88rem;text-decoration:none;letter-spacing:.04em;transition:all .3s;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;}
+.btn-primary:hover{background:var(--or-c);transform:translateY(-2px);box-shadow:0 8px 30px rgba(201,168,76,.35);}
+.btn-primary:disabled{opacity:.7;cursor:not-allowed;transform:none;}
+.btn-outline{background:transparent;color:#fff;padding:.9rem 2.2rem;border-radius:3rem;font-weight:400;font-size:.88rem;text-decoration:none;border:1px solid rgba(255,255,255,.3);transition:all .3s;}
+.btn-outline:hover{border-color:var(--or-c);color:var(--or-c);}
+.hero-stats{position:absolute;left:3rem;bottom:3rem;z-index:2;display:flex;gap:1.2rem;}
+.stat-card{background:rgba(255,255,255,.06);border:1px solid rgba(201,168,76,.25);border-radius:1rem;padding:1rem 1.4rem;text-align:center;backdrop-filter:blur(8px);}
+.stat-num{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:400;color:var(--or-c);line-height:1;}
+.stat-label{font-size:.65rem;color:rgba(255,255,255,.45);letter-spacing:.08em;text-transform:uppercase;margin-top:.2rem;}
+
+.strip{background:var(--or);padding:1rem 3rem;display:flex;align-items:center;justify-content:center;gap:3rem;flex-wrap:wrap;}
+.strip-item{display:flex;align-items:center;gap:.5rem;font-size:.75rem;font-weight:600;color:var(--vert);letter-spacing:.06em;text-transform:uppercase;}
+.strip-item::before{content:'✦';font-size:.5rem;}
+
+section{padding:6rem 3rem;}
+.section-tag{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--vert-c);font-weight:600;margin-bottom:1rem;display:flex;align-items:center;gap:.6rem;}
+.section-tag::before{content:'';width:24px;height:1px;background:var(--vert-c);}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2.2rem,4vw,3.2rem);font-weight:300;line-height:1.1;color:var(--vert);margin-bottom:1rem;}
+h2 em{font-style:italic;color:var(--vert-c);}
+
+.emotional-bg{background:var(--blanc);}
+.emotional-inner{max-width:800px;margin:0 auto;text-align:center;}
+.emotional-inner p{color:var(--doux);line-height:1.8;font-weight:300;font-size:1.05rem;}
+
+.paradigm{background:var(--creme);text-align:center;}
+.paradigm-quote{font-family:'Cormorant Garamond',serif;font-size:clamp(1.6rem,3vw,2.4rem);font-weight:400;color:var(--vert);line-height:1.3;max-width:900px;margin:0 auto 3rem;font-style:italic;}
+.paradigm-quote::before,.paradigm-quote::after{content:'"';color:var(--or);font-size:1.3em;}
+.paradigm-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;max-width:1100px;margin:0 auto;}
+.inv-card{background:#fff;border-radius:1.4rem;overflow:hidden;border:1px solid var(--border);transition:transform .35s,box-shadow .35s;position:relative;}
+.inv-card:hover{transform:translateY(-6px);box-shadow:0 20px 50px rgba(26,58,42,.12);}
+.inv-card.featured{border:2px solid rgba(201,168,76,.4);}
+.inv-header{padding:2rem 2rem 1rem 2rem;border-bottom:1px solid var(--border);}
+.inv-icon{width:50px;height:50px;background:var(--vert);color:var(--or-c);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:1rem;}
+.inv-card h3{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:400;color:var(--vert);margin-bottom:.5rem;}
+.inv-body{padding:2rem;}
+.inv-body p{font-size:.95rem;color:var(--doux);line-height:1.7;}
+
+.inst-bg{background:var(--vert);position:relative;overflow:hidden;}
+.inst-bg .hero-dots{opacity:.6;}
+.inst-bg .section-tag{color:var(--or-c);}
+.inst-bg .section-tag::before{background:var(--or-c);}
+.inst-bg h2{color:#fff;}
+.inst-bg h2 em{color:var(--or-c);}
+.inst-bg .inst-intro{color:rgba(255,255,255,.8);font-weight:300;font-size:1.05rem;max-width:700px;margin:0 auto 3rem;text-align:center;line-height:1.8;}
+.inst-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;max-width:1100px;margin:0 auto;}
+.inst-card{background:rgba(255,255,255,.05);border:1px solid rgba(201,168,76,.2);border-radius:1.4rem;padding:2.2rem;backdrop-filter:blur(8px);transition:transform .3s,border-color .3s;}
+.inst-card:hover{transform:translateY(-4px);border-color:rgba(201,168,76,.5);}
+.inst-card h3{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:400;color:var(--or-c);margin-bottom:.8rem;}
+.inst-card p{color:rgba(255,255,255,.7);line-height:1.7;font-weight:300;font-size:.95rem;}
+
+.authority-bg{background:var(--blanc);text-align:center;}
+.jhup-container{background:#fff;border:1px solid var(--border);border-radius:1.2rem;padding:2rem 3rem;display:inline-block;box-shadow:0 10px 40px rgba(26,58,42,.08);margin-top:2rem;}
+.jhup-svg{width:340px;height:auto;max-width:100%;}
+
+.form-bg{background:var(--creme);}
+.form-inner{max-width:780px;margin:0 auto;text-align:center;}
+.form-inner p{color:var(--doux);line-height:1.8;font-weight:300;font-size:1.05rem;margin-bottom:2.5rem;}
+.form-inner p strong{color:var(--vert);font-weight:600;}
+.signup-form{background:#fff;border-radius:1.4rem;padding:2.5rem;border:1px solid var(--border);box-shadow:0 20px 50px rgba(26,58,42,.08);text-align:left;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;}
+.form-field{margin-bottom:1.2rem;}
+.form-field label{display:block;font-size:.72rem;font-weight:600;color:var(--vert);letter-spacing:.06em;text-transform:uppercase;margin-bottom:.5rem;}
+.form-field label .req{color:var(--or);margin-left:2px;}
+.form-field input,.form-field select,.form-field textarea{width:100%;padding:.9rem 1.1rem;border:1px solid var(--border);border-radius:.7rem;font-family:'DM Sans',sans-serif;font-size:.92rem;color:var(--texte);background:var(--blanc);transition:border-color .3s,box-shadow .3s;}
+.form-field input:focus,.form-field select:focus,.form-field textarea:focus{outline:none;border-color:var(--vert-c);box-shadow:0 0 0 3px rgba(74,140,92,.15);}
+.form-field input::placeholder,.form-field textarea::placeholder{color:rgba(74,94,68,.45);}
+.form-field select{cursor:pointer;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%234a5e44' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center;padding-right:2.5rem;}
+.form-field textarea{resize:vertical;min-height:80px;}
+.signup-form .btn-primary{width:100%;margin-top:.8rem;padding:1rem;}
+.form-privacy{margin-top:1rem;font-size:.72rem;color:var(--doux);font-style:italic;text-align:center;}
+
+.hp-field{position:absolute;left:-9999px;opacity:0;height:0;width:0;}
+
+.form-success{display:none;text-align:center;padding:2rem 1rem;}
+.form-success.show{display:block;animation:fadeUp .5s ease both;}
+.form-success .check-icon{width:70px;height:70px;background:var(--vert-c);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:2rem;margin:0 auto 1.2rem;}
+.form-success h3{font-family:'Cormorant Garamond',serif;font-size:1.8rem;color:var(--vert);margin-bottom:.8rem;}
+.form-success p{color:var(--doux);line-height:1.7;font-size:.95rem;}
+
+footer{background:#0f2218;padding:4rem 3rem 2rem;border-top:1px solid rgba(201,168,76,.12);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.06);padding-top:1.4rem;display:flex;align-items:center;justify-content:space-between;max-width:1100px;margin:0 auto;}
+.footer-copy{font-size:.72rem;color:rgba(255,255,255,.22);font-weight:300;}
+.footer-links{display:flex;gap:1.4rem;}
+.footer-links a{font-size:.72rem;color:rgba(255,255,255,.4);text-decoration:none;transition:color .3s;}
+.footer-links a:hover{color:var(--or-c);}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+
+@media(max-width:900px){
+nav{padding:1rem 1.5rem;}
+.nav-links{display:none;}
+section{padding:4rem 1.5rem;}
+.hero-content{padding:0 1.5rem;}
+.hero-image-right{width:100%;opacity:.2;z-index:0;}
+.hero-stats{display:none;}
+.paradigm-grid,.inst-grid{grid-template-columns:1fr;}
+.form-row{grid-template-columns:1fr;}
+.signup-form{padding:1.8rem;}
+.footer-bottom{flex-direction:column;gap:1rem;text-align:center;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "The Return of Diaspora Doctors",
+  "author": {"@type": "Person", "name": "Cevito Wilson"},
+  "publisher": {"@type": "Organization", "name": "Johns Hopkins University Press"},
+  "description": "Revolutionizing African Healthcare with ICT and AI.",
+  "inLanguage": ["en", "fr"]
+}
+</script>
+</head>
+<body>
+
+<nav>
+<a href="index.html" class="logo">Tresor<span>Health</span></a>
+<div class="nav-links">
+<a href="index.html#inventions" class="nav-link" data-i18n="nav.inventions">Inventions</a>
+<a href="return-of-diaspora-doctors.html" class="nav-link active" data-i18n="nav.publications">Publications</a>
+<a href="bio.html" class="nav-link" data-i18n="nav.bio">Bio</a>
+<a href="partners.html" class="nav-link" data-i18n="nav.partners">Partners</a>
+</div>
+<div class="nav-auth">
+<div class="lang-switch">
+<button class="lang-btn active" data-lang="en" onclick="setLanguage('en')">EN</button>
+<button class="lang-btn" data-lang="fr" onclick="setLanguage('fr')">FR</button>
+</div>
+<a href="partners.html#contact" class="btn-connexion" data-i18n="nav.contact">Contact Us</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="hero-bg"></div>
+<div class="hero-dots"></div>
+<div class="hero-image-right"></div>
+<div class="hero-content">
+<div class="hero-tag" data-i18n="hero.tag">Johns Hopkins University Press · 2026</div>
+<h1 data-i18n="hero.title">The Return of Diaspora<br/><em>Doctors</em></h1>
+<p class="hero-sub" data-i18n="hero.sub">You've had the dream of going home. Here is the practical roadmap to make it happen — physically and virtually. Revolutionizing African healthcare with ICT and AI.</p>
+<div class="hero-btns">
+<a href="#signup" class="btn-primary" data-i18n="hero.cta1">Get the Free Executive Summary</a>
+<a href="#paradigm" class="btn-outline" data-i18n="hero.cta2">Discover the 4 inventions</a>
+</div>
+</div>
+<div class="hero-stats">
+<div class="stat-card"><div class="stat-num">4</div><div class="stat-label" data-i18n="hero.stat1">Interconnected Inventions</div></div>
+<div class="stat-card"><div class="stat-num">JHU</div><div class="stat-label" data-i18n="hero.stat2">University Press</div></div>
+<div class="stat-card"><div class="stat-num">AI</div><div class="stat-label" data-i18n="hero.stat3">Powered Framework</div></div>
+</div>
+</section>
+
+<div class="strip">
+<span class="strip-item" data-i18n="strip.1">Pan-African Vision</span>
+<span class="strip-item" data-i18n="strip.2">AI &amp; ICT</span>
+<span class="strip-item" data-i18n="strip.3">Diaspora Engagement</span>
+<span class="strip-item" data-i18n="strip.4">Health Equity</span>
+</div>
+
+<section class="emotional-bg">
+<div class="emotional-inner reveal">
+<div class="section-tag" data-i18n="emotional.tag">Why this book</div>
+<h2 data-i18n="emotional.title">This isn't just about a job.<br/><em>It's about belonging.</em></h2>
+<p data-i18n="emotional.text">You left Africa for training. You built a career abroad. But the pull to return is real. This book is the roadmap the continent has been waiting for — a bridge between the expertise you carry and the home you never stopped loving.</p>
+</div>
+</section>
+
+<section class="paradigm" id="paradigm">
+<div class="reveal">
+<p class="paradigm-quote" data-i18n="paradigm.quote">A New Framework: 4 Interconnected Inventions to Change the Paradigm</p>
+</div>
+<div class="section-tag reveal" style="justify-content:center;" data-i18n="pillars.tag">More than a book — a legacy</div>
+<h2 class="reveal" style="text-align:center;margin-bottom:3rem;" data-i18n="pillars.title">Three pillars of a<br/><em>transformative return</em></h2>
+<div class="paradigm-grid">
+<div class="inv-card reveal">
+<div class="inv-header"><div class="inv-icon">🌍</div><h3 data-i18n="pillar1.title">Pan-African Hospital Platform</h3></div>
+<div class="inv-body"><p data-i18n="pillar1.text">Work seamlessly across borders — both virtually and physically. A unified architecture connecting diaspora expertise to African hospitals in real time.</p></div>
+</div>
+<div class="inv-card reveal">
+<div class="inv-header"><div class="inv-icon">🎓</div><h3 data-i18n="pillar2.title">Legacy Training Model</h3></div>
+<div class="inv-body"><p data-i18n="pillar2.text">Train local African doctors at scale. Turn your expertise into permanent excellence — a mentorship architecture that outlives any single mission.</p></div>
+</div>
+<div class="inv-card featured reveal">
+<div class="inv-header"><div class="inv-icon">♾️</div><h3 data-i18n="pillar3.title">Immortal Doctor Vision</h3></div>
+<div class="inv-body"><p data-i18n="pillar3.text">Use AI to serve Africa forever, even after retirement. Encode your clinical reasoning into intelligent systems that keep giving, generation after generation.</p></div>
+</div>
+</div>
+</section>
+
+<section class="inst-bg">
+<div class="hero-dots"></div>
+<div style="position:relative;z-index:2;">
+<div class="section-tag reveal" style="justify-content:center;" data-i18n="inst.tag">For Ministries &amp; Hospitals</div>
+<h2 class="reveal" style="text-align:center;margin-bottom:1rem;" data-i18n="inst.title">Institutional <em>impact</em></h2>
+<p class="inst-intro reveal" data-i18n="inst.intro">A scalable model to integrate diaspora expertise without disrupting budgets — designed for health ministers, hospital directors, and development agencies.</p>
+<div class="inst-grid">
+<div class="inst-card reveal">
+<h3 data-i18n="inst.1.title">Accelerated Capacity Building</h3>
+<p data-i18n="inst.1.text">Deploy structured protocols that multiply local clinical capacity by 3x within 18 months.</p>
+</div>
+<div class="inst-card reveal">
+<h3 data-i18n="inst.2.title">Cost-Efficient Expertise Integration</h3>
+<p data-i18n="inst.2.text">Access certified specialist oversight at a fraction of traditional expatriation costs.</p>
+</div>
+<div class="inst-card reveal">
+<h3 data-i18n="inst.3.title">Digital Accreditation &amp; Quality Standards</h3>
+<p data-i18n="inst.3.text">Implement standardized clinical protocols aligned with international accreditation benchmarks.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="authority-bg">
+<div class="reveal">
+<div class="section-tag" style="justify-content:center;" data-i18n="authority.tag">Published in partnership with</div>
+<h2 data-i18n="authority.title">A press of <em>global authority</em></h2>
+<div class="jhup-container">
+<svg class="jhup-svg" viewBox="0 0 500 130" xmlns="http://www.w3.org/2000/svg">
+<path d="M40 15 L75 15 L75 55 C75 90 40 115 40 115 C40 115 5 90 5 55 L5 15 Z" fill="#002D62"/>
+<text x="40" y="75" font-family="Georgia, serif" font-size="50" fill="white" text-anchor="middle" font-style="italic">jh</text>
+<text x="95" y="80" font-family="Georgia, serif" font-size="38" fill="#002D62" letter-spacing="0.5">JOHNS HOPKINS</text>
+<text x="98" y="110" font-family="Arial, sans-serif" font-size="16" fill="#002D62" letter-spacing="3">UNIVERSITY PRESS</text>
+</svg>
+</div>
+</div>
+</section>
+
+<section class="form-bg" id="signup">
+<div class="form-inner reveal">
+<div class="section-tag" style="justify-content:center;" data-i18n="form.tag">Priority Access</div>
+<h2 data-i18n="form.title">Join the <em>priority list</em></h2>
+<p data-i18n="form.text">Join the priority list to instantly receive the <strong>5-Page Return Readiness Checklist</strong>, plus get exclusive monthly briefings and early chapter access before the official 2026 launch.</p>
+
+<form class="signup-form" id="bookForm" action="https://formspree.io/f/mdezpngg" method="POST">
+  <div class="hp-field" aria-hidden="true">
+    <label>Leave this empty: <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"/></label>
+  </div>
+  
+  <div class="form-row">
+    <div class="form-field">
+      <label for="fname" data-i18n="form.fname_label">First Name <span class="req">*</span></label>
+      <input type="text" id="fname" name="first_name" required data-i18n-placeholder="form.fname" placeholder="John"/>
+    </div>
+    <div class="form-field">
+      <label for="lname" data-i18n="form.lname_label">Last Name <span class="req">*</span></label>
+      <input type="text" id="lname" name="last_name" required data-i18n-placeholder="form.lname" placeholder="Doe"/>
+    </div>
+  </div>
+
+  <div class="form-row">
+    <div class="form-field">
+      <label for="email" data-i18n="form.email_label">Email <span class="req">*</span></label>
+      <input type="email" id="email" name="email" required data-i18n-placeholder="form.email" placeholder="john@example.com"/>
+    </div>
+    <div class="form-field">
+      <label for="phone" data-i18n="form.phone_label">Phone <span style="font-weight:400;text-transform:none;color:var(--doux);">(optional)</span></label>
+      <input type="tel" id="phone" name="phone" data-i18n-placeholder="form.phone" placeholder="+358 40 123 4567"/>
+    </div>
+  </div>
+
+  <div class="form-row">
+    <div class="form-field">
+      <label for="country" data-i18n="form.country_label">Country <span class="req">*</span></label>
+      <select id="country" name="country" required data-i18n-placeholder="form.country">
+        <option value="" disabled selected data-i18n="form.country_select">Select your country</option>
+        <option value="Finland">Finland</option>
+        <option value="France">France</option>
+        <option value="Belgium">Belgium</option>
+        <option value="Canada">Canada</option>
+        <option value="USA">United States</option>
+        <option value="UK">United Kingdom</option>
+        <option value="Germany">Germany</option>
+        <option value="Netherlands">Netherlands</option>
+        <option value="Cameroon">Cameroon</option>
+        <option value="Senegal">Senegal</option>
+        <option value="Ivory Coast">Ivory Coast</option>
+        <option value="DR Congo">DR Congo</option>
+        <option value="Nigeria">Nigeria</option>
+        <option value="Kenya">Kenya</option>
+        <option value="South Africa">South Africa</option>
+        <option value="Morocco">Morocco</option>
+        <option value="Tunisia">Tunisia</option>
+        <option value="Other">Other</option>
+      </select>
+    </div>
+    <div class="form-field">
+      <label for="role" data-i18n="form.role_label">Professional Role <span class="req">*</span></label>
+      <select id="role" name="professional_role" required data-i18n-placeholder="form.role">
+        <option value="" disabled selected data-i18n="form.role_select">Select your role</option>
+        <option value="Diaspora Doctor" data-i18n="form.role_doctor">Diaspora Doctor</option>
+        <option value="Local Doctor" data-i18n="form.role_local">Local African Doctor</option>
+        <option value="Medical Researcher" data-i18n="form.role_researcher">Medical Researcher</option>
+        <option value="Ministry / Government Official" data-i18n="form.role_ministry">Ministry / Government Official</option>
+        <option value="Hospital Director" data-i18n="form.role_director">Hospital Director</option>
+        <option value="NGO / Humanitarian Worker" data-i18n="form.role_ngo">NGO / Humanitarian Worker</option>
+        <option value="University Academic" data-i18n="form.role_academic">University Academic</option>
+        <option value="Health Tech Entrepreneur" data-i18n="form.role_tech">Health Tech Entrepreneur</option>
+        <option value="Student" data-i18n="form.role_student">Student</option>
+        <option value="Other" data-i18n="form.role_other">Other</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="form-field">
+    <label for="org" data-i18n="form.org_label">Organization / Institution <span style="font-weight:400;text-transform:none;color:var(--doux);">(optional)</span></label>
+    <input type="text" id="org" name="organization" data-i18n-placeholder="form.org" placeholder="e.g. University Hospital, Ministry of Health, WHO..."/>
+  </div>
+
+  <div class="form-field">
+    <label for="interest" data-i18n="form.interest_label">Your main interest <span class="req">*</span></label>
+    <select id="interest" name="interest" required data-i18n-placeholder="form.interest">
+      <option value="" disabled selected data-i18n="form.interest_select">What brings you here?</option>
+      <option value="Read the book" data-i18n="form.interest_read">Read the book</option>
+      <option value="License AudioForm technology" data-i18n="form.interest_audioform">License AudioForm technology</option>
+      <option value="License Doubai platform" data-i18n="form.interest_doubai">License Doubai platform</option>
+      <option value="Institutional partnership" data-i18n="form.interest_partner">Institutional partnership</option>
+      <option value="Academic collaboration" data-i18n="form.interest_academic">Academic collaboration</option>
+      <option value="Media / Press inquiry" data-i18n="form.interest_media">Media / Press inquiry</option>
+      <option value="Other" data-i18n="form.interest_other">Other</option>
+    </select>
+  </div>
+
+  <div class="form-field">
+    <label for="message" data-i18n="form.message_label">Message <span style="font-weight:400;text-transform:none;color:var(--doux);">(optional)</span></label>
+    <textarea id="message" name="message" rows="3" data-i18n-placeholder="form.message" placeholder="Tell us about your interest, your project, or any question..."></textarea>
+  </div>
+
+  <input type="hidden" name="_subject" value="New Priority List Request — Return of Diaspora Doctors"/>
+  
+  <button type="submit" class="btn-primary" id="submitBtn" data-i18n="form.button">Send Me the Blueprint →</button>
+  <p class="form-privacy" data-i18n="form.privacy">🔒 Your information is secure. We never share your data.</p>
+</form>
+
+<div class="form-success" id="formSuccess">
+  <div class="check-icon">✓</div>
+  <h3 data-i18n="form.success_title">You're on the list!</h3>
+  <p data-i18n="form.success_text">Thank you for your interest. Your 5-Page Return Readiness Checklist is ready.</p>
+  <a href="assets/return-readiness-checklist.pdf" download class="btn-primary" style="display:inline-block;margin-top:1.5rem;text-decoration:none;" data-i18n="form.download_btn">📥 Download your Checklist (PDF)</a>
+  <p style="margin-top:1.2rem;font-size:.85rem;color:var(--doux);" data-i18n="form.success_email">A confirmation has also been sent to your email.</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+<div class="footer-bottom">
+<p class="footer-copy" data-i18n="footer.copy">© 2026 Tresor Health · Cevito Wilson · All rights reserved.</p>
+<div class="footer-links">
+<a href="index.html" data-i18n="footer.home">Home</a>
+<a href="return-of-diaspora-doctors.html" data-i18n="footer.book">The Book</a>
+<a href="bio.html" data-i18n="footer.bio">Bio</a>
+<a href="partners.html#contact" data-i18n="footer.contact">Contact</a>
+</div>
+</div>
+</footer>
+
+<script>
+const translations = {
+  en: {
+    "nav.inventions": "Inventions", "nav.publications": "Publications", "nav.bio": "Bio", "nav.partners": "Partners", "nav.contact": "Contact Us",
+    "hero.tag": "Johns Hopkins University Press · 2026",
+    "hero.title": "The Return of Diaspora<br/><em>Doctors</em>",
+    "hero.sub": "You've had the dream of going home. Here is the practical roadmap to make it happen — physically and virtually. Revolutionizing African healthcare with ICT and AI.",
+    "hero.cta1": "Get the Free Executive Summary", "hero.cta2": "Discover the 4 inventions",
+    "hero.stat1": "Interconnected Inventions", "hero.stat2": "University Press", "hero.stat3": "Powered Framework",
+    "strip.1": "Pan-African Vision", "strip.2": "AI & ICT", "strip.3": "Diaspora Engagement", "strip.4": "Health Equity",
+    "emotional.tag": "Why this book", "emotional.title": "This isn't just about a job.<br/><em>It's about belonging.</em>",
+    "emotional.text": "You left Africa for training. You built a career abroad. But the pull to return is real. This book is the roadmap the continent has been waiting for — a bridge between the expertise you carry and the home you never stopped loving.",
+    "paradigm.quote": "A New Framework: 4 Interconnected Inventions to Change the Paradigm",
+    "pillars.tag": "More than a book — a legacy", "pillars.title": "Three pillars of a<br/><em>transformative return</em>",
+    "pillar1.title": "Pan-African Hospital Platform", "pillar1.text": "Work seamlessly across borders — both virtually and physically. A unified architecture connecting diaspora expertise to African hospitals in real time.",
+    "pillar2.title": "Legacy Training Model", "pillar2.text": "Train local African doctors at scale. Turn your expertise into permanent excellence — a mentorship architecture that outlives any single mission.",
+    "pillar3.title": "Immortal Doctor Vision", "pillar3.text": "Use AI to serve Africa forever, even after retirement. Encode your clinical reasoning into intelligent systems that keep giving, generation after generation.",
+    "inst.tag": "For Ministries & Hospitals", "inst.title": "Institutional <em>impact</em>",
+    "inst.intro": "A scalable model to integrate diaspora expertise without disrupting budgets — designed for health ministers, hospital directors, and development agencies.",
+    "inst.1.title": "Accelerated Capacity Building", "inst.1.text": "Deploy structured protocols that multiply local clinical capacity by 3x within 18 months.",
+    "inst.2.title": "Cost-Efficient Expertise Integration", "inst.2.text": "Access certified specialist oversight at a fraction of traditional expatriation costs.",
+    "inst.3.title": "Digital Accreditation & Quality Standards", "inst.3.text": "Implement standardized clinical protocols aligned with international accreditation benchmarks.",
+    "authority.tag": "Published in partnership with", "authority.title": "A press of <em>global authority</em>",
+    "form.tag": "Priority Access", "form.title": "Join the <em>priority list</em>",
+    "form.text": "Join the priority list to instantly receive the <strong>5-Page Return Readiness Checklist</strong>, plus get exclusive monthly briefings and early chapter access before the official 2026 launch.",
+    "form.fname": "John", "form.lname": "Doe", "form.email": "john@example.com", "form.phone": "+358 40 123 4567",
+    "form.country_select": "Select your country", "form.role_select": "Select your role", "form.interest_select": "What brings you here?",
+    "form.org": "e.g. University Hospital, Ministry of Health, WHO...",
+    "form.message": "Tell us about your interest, your project, or any question...",
+    "form.fname_label": "First Name <span class='req'>*</span>", "form.lname_label": "Last Name <span class='req'>*</span>",
+    "form.email_label": "Email <span class='req'>*</span>", "form.phone_label": "Phone <span style='font-weight:400;text-transform:none;color:var(--doux);'>(optional)</span>",
+    "form.country_label": "Country <span class='req'>*</span>", "form.role_label": "Professional Role <span class='req'>*</span>",
+    "form.org_label": "Organization / Institution <span style='font-weight:400;text-transform:none;color:var(--doux);'>(optional)</span>",
+    "form.interest_label": "Your main interest <span class='req'>*</span>", "form.message_label": "Message <span style='font-weight:400;text-transform:none;color:var(--doux);'>(optional)</span>",
+    "form.role_doctor": "Diaspora Doctor", "form.role_local": "Local African Doctor", "form.role_researcher": "Medical Researcher",
+    "form.role_ministry": "Ministry / Government Official", "form.role_director": "Hospital Director",
+    "form.role_ngo": "NGO / Humanitarian Worker", "form.role_academic": "University Academic",
+    "form.role_tech": "Health Tech Entrepreneur", "form.role_student": "Student", "form.role_other": "Other",
+    "form.interest_read": "Read the book", "form.interest_audioform": "License AudioForm technology",
+    "form.interest_doubai": "License Doubai platform", "form.interest_partner": "Institutional partnership",
+    "form.interest_academic": "Academic collaboration", "form.interest_media": "Media / Press inquiry", "form.interest_other": "Other",
+    "form.button": "Send Me the Blueprint →",
+    "form.privacy": "🔒 Your information is secure. We never share your data.",
+    "form.sending": "Sending…",
+    "form.error": "Something went wrong. Please try again or write directly to wilsoncevito@tresor-health.com",
+    "form.success_title": "You're on the list!",
+    "form.success_text": "Thank you for your interest. You will receive the 5-Page Return Readiness Checklist shortly at the email address you provided.",
+    "form.download_btn": "📥 Download your Checklist (PDF)",
+    "form.success_email": "A confirmation has also been sent to your email.",
+    "footer.copy": "© 2026 Tresor Health · Cevito Wilson · All rights reserved.",
+    "footer.home": "Home", "footer.book": "The Book", "footer.bio": "Bio", "footer.contact": "Contact"
+  },
+  fr: {
+    "nav.inventions": "Inventions", "nav.publications": "Publications", "nav.bio": "Bio", "nav.partners": "Partenaires", "nav.contact": "Nous Contacter",
+    "hero.tag": "Johns Hopkins University Press · 2026",
+    "hero.title": "Le Retour des Médecins<br/><em>de la Diaspora</em>",
+    "hero.sub": "Vous avez rêvé de rentrer. Voici la feuille de route pratique pour y parvenir — physiquement et virtuellement. Révolutionner la santé africaine par les TIC et l'IA.",
+    "hero.cta1": "Recevoir le Résumé Gratuit", "hero.cta2": "Découvrir les 4 inventions",
+    "hero.stat1": "Inventions Interconnectées", "hero.stat2": "University Press", "hero.stat3": "Cadre Piloté par l'IA",
+    "strip.1": "Vision Panafricaine", "strip.2": "IA & TIC", "strip.3": "Engagement Diaspora", "strip.4": "Équité en Santé",
+    "emotional.tag": "Pourquoi ce livre", "emotional.title": "Ce n'est pas qu'un emploi.<br/><em>C'est l'appartenance.</em>",
+    "emotional.text": "Vous avez quitté l'Afrique pour vous former. Vous avez bâti une carrière à l'étranger. Mais l'appel du retour est réel. Ce livre est la feuille de route que le continent attendait — un pont entre l'expertise que vous portez et la maison que vous n'avez jamais cessé d'aimer.",
+    "paradigm.quote": "Un Nouveau Cadre : 4 Inventions Interconnectées pour Changer le Paradigme",
+    "pillars.tag": "Plus qu'un livre — un héritage", "pillars.title": "Trois piliers d'un<br/><em>retour transformateur</em>",
+    "pillar1.title": "Plateforme Hospitalière Panafricaine", "pillar1.text": "Travaillez sans frontières — virtuellement et physiquement. Une architecture unifiée connectant l'expertise de la diaspora aux hôpitaux africains en temps réel.",
+    "pillar2.title": "Modèle de Formation Héritage", "pillar2.text": "Formez les médecins africains à grande échelle. Transformez votre expertise en excellence permanente — une architecture de mentorat qui survit à toute mission.",
+    "pillar3.title": "Vision du Médecin Immortel", "pillar3.text": "Utilisez l'IA pour servir l'Afrique pour toujours, même après la retraite. Encodez votre raisonnement clinique dans des systèmes intelligents qui continuent de donner, génération après génération.",
+    "inst.tag": "Pour Ministères & Hôpitaux", "inst.title": "Impact <em>institutionnel</em>",
+    "inst.intro": "Un modèle évolutif pour intégrer l'expertise de la diaspora sans perturber les budgets — conçu pour les ministres de la santé, les directeurs d'hôpitaux et les agences de développement.",
+    "inst.1.title": "Renforcement Accéléré des Capacités", "inst.1.text": "Déployez des protocoles structurés qui multiplient la capacité clinique locale par 3 en 18 mois.",
+    "inst.2.title": "Intégration Rentable de l'Expertise", "inst.2.text": "Accédez à une supervision spécialisée certifiée à une fraction des coûts traditionnels d'expatriation.",
+    "inst.3.title": "Accréditation Numérique & Normes de Qualité", "inst.3.text": "Mettez en œuvre des protocoles cliniques standardisés alignés sur les référentiels internationaux d'accréditation.",
+    "authority.tag": "Publié en partenariat avec", "authority.title": "Une maison d'<em>autorité mondiale</em>",
+    "form.tag": "Accès Prioritaire", "form.title": "Rejoignez la <em>liste prioritaire</em>",
+    "form.text": "Rejoignez la liste prioritaire pour recevoir immédiatement la <strong>Checklist de Préparation au Retour (5 pages)</strong>, ainsi que des briefings mensuels exclusifs et un accès anticipé aux chapitres avant le lancement officiel 2026.",
+    "form.fname": "Jean", "form.lname": "Dupont", "form.email": "jean@exemple.com", "form.phone": "+33 6 12 34 56 78",
+    "form.country_select": "Sélectionnez votre pays", "form.role_select": "Sélectionnez votre rôle", "form.interest_select": "Qu'est-ce qui vous amène ici ?",
+    "form.org": "ex. CHU, Ministère de la Santé, OMS...",
+    "form.message": "Parlez-nous de votre intérêt, de votre projet, ou de toute question...",
+    "form.fname_label": "Prénom <span class='req'>*</span>", "form.lname_label": "Nom <span class='req'>*</span>",
+    "form.email_label": "Email <span class='req'>*</span>", "form.phone_label": "Téléphone <span style='font-weight:400;text-transform:none;color:var(--doux);'>(optionnel)</span>",
+    "form.country_label": "Pays <span class='req'>*</span>", "form.role_label": "Rôle professionnel <span class='req'>*</span>",
+    "form.org_label": "Organisation / Institution <span style='font-weight:400;text-transform:none;color:var(--doux);'>(optionnel)</span>",
+    "form.interest_label": "Votre intérêt principal <span class='req'>*</span>", "form.message_label": "Message <span style='font-weight:400;text-transform:none;color:var(--doux);'>(optionnel)</span>",
+    "form.role_doctor": "Médecin de la Diaspora", "form.role_local": "Médecin Africain Local", "form.role_researcher": "Chercheur Médical",
+    "form.role_ministry": "Fonctionnaire Ministère / Gouvernement", "form.role_director": "Directeur d'Hôpital",
+    "form.role_ngo": "Travailleur ONG / Humanitaire", "form.role_academic": "Universitaire",
+    "form.role_tech": "Entrepreneur Health-Tech", "form.role_student": "Étudiant", "form.role_other": "Autre",
+    "form.interest_read": "Lire le livre", "form.interest_audioform": "Licencier la technologie AudioForm",
+    "form.interest_doubai": "Licencier la plateforme Doubai", "form.interest_partner": "Partenariat institutionnel",
+    "form.interest_academic": "Collaboration académique", "form.interest_media": "Demande média / presse", "form.interest_other": "Autre",
+    "form.button": "Recevoir la Feuille de Route →",
+    "form.privacy": "🔒 Vos informations sont sécurisées. Nous ne partageons jamais vos données.",
+    "form.sending": "Envoi en cours…",
+    "form.error": "Une erreur est survenue. Veuillez réessayer ou écrire directement à wilsoncevito@tresor-health.com",
+    "form.success_title": "Vous êtes sur la liste !",
+    "form.success_text": "Merci pour votre intérêt. Vous recevrez sous peu la Checklist de Préparation au Retour (5 pages) à l'adresse email indiquée.",
+    "form.download_btn": "📥 Télécharger votre Checklist (PDF)",
+    "form.success_email": "Une confirmation a également été envoyée à votre email.",
+    "footer.copy": "© 2026 Tresor Health · Cevito Wilson · Tous droits réservés.",
+    "footer.home": "Accueil", "footer.book": "Le Livre", "footer.bio": "Bio", "footer.contact": "Contact"
+  }
+};
+
+let currentLang = 'en';
+
+function setLanguage(lang) {
+  currentLang = lang;
+  document.documentElement.lang = lang;
+  document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.toggle('active', btn.dataset.lang === lang));
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.dataset.i18n;
+    if (translations[lang] && translations[lang][key]) el.innerHTML = translations[lang][key];
+  });
+  document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+    const key = el.dataset.i18nPlaceholder;
+    if (translations[lang] && translations[lang][key]) el.placeholder = translations[lang][key];
+  });
+  document.title = lang === 'en'
+    ? 'The Return of Diaspora Doctors · Cevito Wilson | Tresor Health'
+    : 'Le Retour des Médecins de la Diaspora · Cevito Wilson | Tresor Health';
+  localStorage.setItem('tresor_lang', lang);
+}
+
+document.addEventListener('DOMContentLoaded', () => setLanguage(localStorage.getItem('tresor_lang') || 'en'));
+
+const obs = new IntersectionObserver(e => {
+  e.forEach((en, i) => { if (en.isIntersecting) setTimeout(() => en.target.classList.add('visible'), i * 80); });
+}, { threshold: .08 });
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+const form = document.getElementById('bookForm');
+const submitBtn = document.getElementById('submitBtn');
+const formSuccess = document.getElementById('formSuccess');
+
+form.addEventListener('submit', async function(e) {
+  e.preventDefault();
+  
+  const honeypot = form.querySelector('input[name="_gotcha"]');
+  if (honeypot && honeypot.value) return;
+  
+  const data = new FormData(form);
+  
+  const originalText = submitBtn.innerHTML;
+  submitBtn.innerHTML = translations[currentLang]['form.sending'];
+  submitBtn.disabled = true;
+  submitBtn.style.opacity = '0.7';
+  
+  try {
+    const response = await fetch(form.action, {
+      method: 'POST',
+      body: data,
+      headers: { 'Accept': 'application/json' }
+    });
+    
+    if (response.ok) {
+      form.style.display = 'none';
+      formSuccess.classList.add('show');
+    } else {
+      throw new Error('Formspree error');
+    }
+  } catch (error) {
+    alert(translations[currentLang]['form.error']);
+    submitBtn.innerHTML = originalText;
+    submitBtn.disabled = false;
+    submitBtn.style.opacity = '1';
+  }
+});
+</script>
+</body>
+</html>
