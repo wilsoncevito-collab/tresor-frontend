@@ -19,7 +19,6 @@
 *{margin:0;padding:0;box-sizing:border-box;}
 html{scroll-behavior:smooth;}
 body{font-family:'DM Sans',sans-serif;background:var(--blanc);color:var(--texte);overflow-x:hidden;}
-
 nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:1rem 3rem;background:rgba(26,58,42,.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(201,168,76,.2);}
 .logo{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:600;color:var(--or-c);letter-spacing:.04em;text-decoration:none;}
 .logo span{color:rgba(255,255,255,.7);font-weight:300;}
@@ -33,7 +32,6 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
 .lang-btn:hover:not(.active){color:var(--or-c);}
 .btn-connexion{background:transparent;border:1px solid rgba(255,255,255,.3);color:rgba(255,255,255,.8);padding:.5rem 1.2rem;border-radius:2rem;font-size:.78rem;font-weight:500;cursor:pointer;font-family:'DM Sans',sans-serif;transition:all .3s;text-decoration:none;}
 .btn-connexion:hover{border-color:var(--or-c);color:var(--or-c);}
-
 .hero{min-height:100vh;background:var(--vert);position:relative;display:flex;align-items:center;overflow:hidden;}
 .hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 60% 80% at 70% 50%,rgba(74,140,92,.18) 0%,transparent 70%),radial-gradient(ellipse 40% 60% at 20% 80%,rgba(201,168,76,.1) 0%,transparent 60%);}
 .hero-dots{position:absolute;inset:0;background-image:radial-gradient(circle,rgba(201,168,76,.06) 1px,transparent 1px);background-size:30px 30px;}
@@ -56,21 +54,17 @@ h1 em{font-style:italic;color:var(--or-c);}
 .stat-card{background:rgba(255,255,255,.06);border:1px solid rgba(201,168,76,.25);border-radius:1rem;padding:1rem 1.4rem;text-align:center;backdrop-filter:blur(8px);}
 .stat-num{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:400;color:var(--or-c);line-height:1;}
 .stat-label{font-size:.65rem;color:rgba(255,255,255,.45);letter-spacing:.08em;text-transform:uppercase;margin-top:.2rem;}
-
 .strip{background:var(--or);padding:1rem 3rem;display:flex;align-items:center;justify-content:center;gap:3rem;flex-wrap:wrap;}
 .strip-item{display:flex;align-items:center;gap:.5rem;font-size:.75rem;font-weight:600;color:var(--vert);letter-spacing:.06em;text-transform:uppercase;}
 .strip-item::before{content:'✦';font-size:.5rem;}
-
 section{padding:6rem 3rem;}
 .section-tag{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--vert-c);font-weight:600;margin-bottom:1rem;display:flex;align-items:center;gap:.6rem;}
 .section-tag::before{content:'';width:24px;height:1px;background:var(--vert-c);}
 h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2.2rem,4vw,3.2rem);font-weight:300;line-height:1.1;color:var(--vert);margin-bottom:1rem;}
 h2 em{font-style:italic;color:var(--vert-c);}
-
 .emotional-bg{background:var(--blanc);}
 .emotional-inner{max-width:800px;margin:0 auto;text-align:center;}
 .emotional-inner p{color:var(--doux);line-height:1.8;font-weight:300;font-size:1.05rem;}
-
 .paradigm{background:var(--creme);text-align:center;}
 .paradigm-quote{font-family:'Cormorant Garamond',serif;font-size:clamp(1.6rem,3vw,2.4rem);font-weight:400;color:var(--vert);line-height:1.3;max-width:900px;margin:0 auto 3rem;font-style:italic;}
 .paradigm-quote::before,.paradigm-quote::after{content:'"';color:var(--or);font-size:1.3em;}
@@ -83,7 +77,6 @@ h2 em{font-style:italic;color:var(--vert-c);}
 .inv-card h3{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:400;color:var(--vert);margin-bottom:.5rem;}
 .inv-body{padding:2rem;}
 .inv-body p{font-size:.95rem;color:var(--doux);line-height:1.7;}
-
 .inst-bg{background:var(--vert);position:relative;overflow:hidden;}
 .inst-bg .hero-dots{opacity:.6;}
 .inst-bg .section-tag{color:var(--or-c);}
@@ -96,11 +89,9 @@ h2 em{font-style:italic;color:var(--vert-c);}
 .inst-card:hover{transform:translateY(-4px);border-color:rgba(201,168,76,.5);}
 .inst-card h3{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:400;color:var(--or-c);margin-bottom:.8rem;}
 .inst-card p{color:rgba(255,255,255,.7);line-height:1.7;font-weight:300;font-size:.95rem;}
-
 .authority-bg{background:var(--blanc);text-align:center;}
 .jhup-container{background:#fff;border:1px solid var(--border);border-radius:1.2rem;padding:2rem 3rem;display:inline-block;box-shadow:0 10px 40px rgba(26,58,42,.08);margin-top:2rem;}
 .jhup-svg{width:340px;height:auto;max-width:100%;}
-
 .form-bg{background:var(--creme);}
 .form-inner{max-width:780px;margin:0 auto;text-align:center;}
 .form-inner p{color:var(--doux);line-height:1.8;font-weight:300;font-size:1.05rem;margin-bottom:2.5rem;}
@@ -117,29 +108,24 @@ h2 em{font-style:italic;color:var(--vert-c);}
 .form-field textarea{resize:vertical;min-height:80px;}
 .signup-form .btn-primary{width:100%;margin-top:.8rem;padding:1rem;}
 .form-privacy{margin-top:1rem;font-size:.72rem;color:var(--doux);font-style:italic;text-align:center;}
-
 .hp-field{position:absolute;left:-9999px;opacity:0;height:0;width:0;}
-
 .form-success{display:none;text-align:center;padding:2rem 1rem;}
 .form-success.show{display:block;animation:fadeUp .5s ease both;}
 .form-success .check-icon{width:70px;height:70px;background:var(--vert-c);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:2rem;margin:0 auto 1.2rem;}
 .form-success h3{font-family:'Cormorant Garamond',serif;font-size:1.8rem;color:var(--vert);margin-bottom:.8rem;}
 .form-success p{color:var(--doux);line-height:1.7;font-size:.95rem;}
-
 footer{background:#0f2218;padding:4rem 3rem 2rem;border-top:1px solid rgba(201,168,76,.12);}
 .footer-bottom{border-top:1px solid rgba(255,255,255,.06);padding-top:1.4rem;display:flex;align-items:center;justify-content:space-between;max-width:1100px;margin:0 auto;}
 .footer-copy{font-size:.72rem;color:rgba(255,255,255,.22);font-weight:300;}
 .footer-links{display:flex;gap:1.4rem;}
 .footer-links a{font-size:.72rem;color:rgba(255,255,255,.4);text-decoration:none;transition:color .3s;}
 .footer-links a:hover{color:var(--or-c);}
-
 @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
 .reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease;}
 .reveal.visible{opacity:1;transform:translateY(0);}
-
 /* ===== MENU HAMBURGER MOBILE ===== */
-.hamburger{display:none;background:none;border:none;color:var(--or-c);font-size:1.8rem;cursor:pointer;padding:.4rem .6rem;}
-.mobile-menu{position:fixed;top:0;right:-100%;width:280px;height:100vh;background:var(--vert);z-index:300;padding:5rem 2rem 2rem;transition:right .35s ease;box-shadow:-10px 0 40px rgba(0,0,0,.4);}
+.hamburger{display:none;background:none;border:none;color:var(--or-c);font-size:2rem;cursor:pointer;padding:.4rem;line-height:1;z-index:210;}
+.mobile-menu{position:fixed;top:0;right:-100%;width:280px;height:100vh;background:var(--vert);z-index:300;padding:5rem 2rem 2rem;transition:right .35s ease;box-shadow:-10px 0 40px rgba(0,0,0,.4);overflow-y:auto;}
 .mobile-menu.open{right:0;}
 .mobile-menu .close-btn{position:absolute;top:1.2rem;right:1.2rem;background:none;border:none;color:var(--or-c);font-size:1.8rem;cursor:pointer;}
 .mobile-menu .nav-link{display:block;color:rgba(255,255,255,.85);font-size:1rem;padding:1rem 0;border-bottom:1px solid rgba(201,168,76,.15);text-transform:none;letter-spacing:.02em;}
@@ -147,9 +133,11 @@ footer{background:#0f2218;padding:4rem 3rem 2rem;border-top:1px solid rgba(201,1
 .mobile-overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:250;opacity:0;pointer-events:none;transition:opacity .3s;}
 .mobile-overlay.open{opacity:1;pointer-events:auto;}
 @media(max-width:900px){
-nav{padding:1rem 1.5rem;}
+nav{padding:.8rem 1rem;}
 .nav-links{display:none;}
-.hamburger{display:block;}
+.hamburger{display:block !important;}
+.lang-switch{display:none !important;}
+.btn-connexion{display:none !important;}
 section{padding:4rem 1.5rem;}
 .hero-content{padding:0 1.5rem;}
 .hero-image-right{width:100%;opacity:.2;z-index:0;}
@@ -173,7 +161,6 @@ section{padding:4rem 1.5rem;}
 </script>
 </head>
 <body>
-
 <nav>
 <a href="index.html" class="logo">Tresor<span>Health</span></a>
 <div class="nav-links">
@@ -200,7 +187,6 @@ section{padding:4rem 1.5rem;}
 <a href="partners.html" class="nav-link" data-i18n="nav.partners">Partners</a>
 <a href="partners.html#contact" class="nav-link" data-i18n="nav.contact">Contact Us</a>
 </div>
-
 
 <section class="hero">
 <div class="hero-bg"></div>
@@ -266,18 +252,9 @@ section{padding:4rem 1.5rem;}
 <h2 class="reveal" style="text-align:center;margin-bottom:1rem;" data-i18n="inst.title">Institutional <em>impact</em></h2>
 <p class="inst-intro reveal" data-i18n="inst.intro">A scalable model to integrate diaspora expertise without disrupting budgets — designed for health ministers, hospital directors, and development agencies.</p>
 <div class="inst-grid">
-<div class="inst-card reveal">
-<h3 data-i18n="inst.1.title">Accelerated Capacity Building</h3>
-<p data-i18n="inst.1.text">Deploy structured protocols that multiply local clinical capacity by 3x within 18 months.</p>
-</div>
-<div class="inst-card reveal">
-<h3 data-i18n="inst.2.title">Cost-Efficient Expertise Integration</h3>
-<p data-i18n="inst.2.text">Access certified specialist oversight at a fraction of traditional expatriation costs.</p>
-</div>
-<div class="inst-card reveal">
-<h3 data-i18n="inst.3.title">Digital Accreditation &amp; Quality Standards</h3>
-<p data-i18n="inst.3.text">Implement standardized clinical protocols aligned with international accreditation benchmarks.</p>
-</div>
+<div class="inst-card reveal"><h3 data-i18n="inst.1.title">Accelerated Capacity Building</h3><p data-i18n="inst.1.text">Deploy structured protocols that multiply local clinical capacity by 3x within 18 months.</p></div>
+<div class="inst-card reveal"><h3 data-i18n="inst.2.title">Cost-Efficient Expertise Integration</h3><p data-i18n="inst.2.text">Access certified specialist oversight at a fraction of traditional expatriation costs.</p></div>
+<div class="inst-card reveal"><h3 data-i18n="inst.3.title">Digital Accreditation &amp; Quality Standards</h3><p data-i18n="inst.3.text">Implement standardized clinical protocols aligned with international accreditation benchmarks.</p></div>
 </div>
 </div>
 </section>
@@ -302,107 +279,36 @@ section{padding:4rem 1.5rem;}
 <div class="section-tag" style="justify-content:center;" data-i18n="form.tag">Priority Access</div>
 <h2 data-i18n="form.title">Join the <em>priority list</em></h2>
 <p data-i18n="form.text">Join the priority list to instantly receive the <strong>5-Page Return Readiness Checklist</strong>, plus get exclusive monthly briefings and early chapter access before the official 2026 launch.</p>
-
 <form class="signup-form" id="bookForm" action="https://formspree.io/f/mdezpngg" method="POST">
-  <div class="hp-field" aria-hidden="true">
-    <label>Leave this empty: <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"/></label>
-  </div>
-  
+  <div class="hp-field" aria-hidden="true"><label>Leave this empty: <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"/></label></div>
   <div class="form-row">
-    <div class="form-field">
-      <label for="fname" data-i18n="form.fname_label">First Name <span class="req">*</span></label>
-      <input type="text" id="fname" name="first_name" required data-i18n-placeholder="form.fname" placeholder="John"/>
-    </div>
-    <div class="form-field">
-      <label for="lname" data-i18n="form.lname_label">Last Name <span class="req">*</span></label>
-      <input type="text" id="lname" name="last_name" required data-i18n-placeholder="form.lname" placeholder="Doe"/>
-    </div>
+    <div class="form-field"><label for="fname" data-i18n="form.fname_label">First Name <span class="req">*</span></label><input type="text" id="fname" name="first_name" required data-i18n-placeholder="form.fname" placeholder="John"/></div>
+    <div class="form-field"><label for="lname" data-i18n="form.lname_label">Last Name <span class="req">*</span></label><input type="text" id="lname" name="last_name" required data-i18n-placeholder="form.lname" placeholder="Doe"/></div>
   </div>
-
   <div class="form-row">
-    <div class="form-field">
-      <label for="email" data-i18n="form.email_label">Email <span class="req">*</span></label>
-      <input type="email" id="email" name="email" required data-i18n-placeholder="form.email" placeholder="john@example.com"/>
-    </div>
-    <div class="form-field">
-      <label for="phone" data-i18n="form.phone_label">Phone <span style="font-weight:400;text-transform:none;color:var(--doux);">(optional)</span></label>
-      <input type="tel" id="phone" name="phone" data-i18n-placeholder="form.phone" placeholder="+358 40 123 4567"/>
-    </div>
+    <div class="form-field"><label for="email" data-i18n="form.email_label">Email <span class="req">*</span></label><input type="email" id="email" name="email" required data-i18n-placeholder="form.email" placeholder="john@example.com"/></div>
+    <div class="form-field"><label for="phone" data-i18n="form.phone_label">Phone <span style="font-weight:400;text-transform:none;color:var(--doux);">(optional)</span></label><input type="tel" id="phone" name="phone" data-i18n-placeholder="form.phone" placeholder="+358 40 123 4567"/></div>
   </div>
-
   <div class="form-row">
     <div class="form-field">
       <label for="country" data-i18n="form.country_label">Country <span class="req">*</span></label>
-      <select id="country" name="country" required data-i18n-placeholder="form.country">
-        <option value="" disabled selected data-i18n="form.country_select">Select your country</option>
-        <option value="Finland">Finland</option>
-        <option value="France">France</option>
-        <option value="Belgium">Belgium</option>
-        <option value="Canada">Canada</option>
-        <option value="USA">United States</option>
-        <option value="UK">United Kingdom</option>
-        <option value="Germany">Germany</option>
-        <option value="Netherlands">Netherlands</option>
-        <option value="Cameroon">Cameroon</option>
-        <option value="Senegal">Senegal</option>
-        <option value="Ivory Coast">Ivory Coast</option>
-        <option value="DR Congo">DR Congo</option>
-        <option value="Nigeria">Nigeria</option>
-        <option value="Kenya">Kenya</option>
-        <option value="South Africa">South Africa</option>
-        <option value="Morocco">Morocco</option>
-        <option value="Tunisia">Tunisia</option>
-        <option value="Other">Other</option>
-      </select>
+      <select id="country" name="country" required><option value="" disabled selected data-i18n="form.country_select">Select your country</option><option value="Finland">Finland</option><option value="France">France</option><option value="Belgium">Belgium</option><option value="Canada">Canada</option><option value="USA">United States</option><option value="UK">United Kingdom</option><option value="Germany">Germany</option><option value="Netherlands">Netherlands</option><option value="Cameroon">Cameroon</option><option value="Senegal">Senegal</option><option value="Ivory Coast">Ivory Coast</option><option value="DR Congo">DR Congo</option><option value="Nigeria">Nigeria</option><option value="Kenya">Kenya</option><option value="South Africa">South Africa</option><option value="Morocco">Morocco</option><option value="Tunisia">Tunisia</option><option value="Other">Other</option></select>
     </div>
     <div class="form-field">
       <label for="role" data-i18n="form.role_label">Professional Role <span class="req">*</span></label>
-      <select id="role" name="professional_role" required data-i18n-placeholder="form.role">
-        <option value="" disabled selected data-i18n="form.role_select">Select your role</option>
-        <option value="Diaspora Doctor" data-i18n="form.role_doctor">Diaspora Doctor</option>
-        <option value="Local Doctor" data-i18n="form.role_local">Local African Doctor</option>
-        <option value="Medical Researcher" data-i18n="form.role_researcher">Medical Researcher</option>
-        <option value="Ministry / Government Official" data-i18n="form.role_ministry">Ministry / Government Official</option>
-        <option value="Hospital Director" data-i18n="form.role_director">Hospital Director</option>
-        <option value="NGO / Humanitarian Worker" data-i18n="form.role_ngo">NGO / Humanitarian Worker</option>
-        <option value="University Academic" data-i18n="form.role_academic">University Academic</option>
-        <option value="Health Tech Entrepreneur" data-i18n="form.role_tech">Health Tech Entrepreneur</option>
-        <option value="Student" data-i18n="form.role_student">Student</option>
-        <option value="Other" data-i18n="form.role_other">Other</option>
-      </select>
+      <select id="role" name="professional_role" required><option value="" disabled selected data-i18n="form.role_select">Select your role</option><option value="Diaspora Doctor" data-i18n="form.role_doctor">Diaspora Doctor</option><option value="Local Doctor" data-i18n="form.role_local">Local African Doctor</option><option value="Medical Researcher" data-i18n="form.role_researcher">Medical Researcher</option><option value="Ministry / Government Official" data-i18n="form.role_ministry">Ministry / Government Official</option><option value="Hospital Director" data-i18n="form.role_director">Hospital Director</option><option value="NGO / Humanitarian Worker" data-i18n="form.role_ngo">NGO / Humanitarian Worker</option><option value="University Academic" data-i18n="form.role_academic">University Academic</option><option value="Health Tech Entrepreneur" data-i18n="form.role_tech">Health Tech Entrepreneur</option><option value="Student" data-i18n="form.role_student">Student</option><option value="Other" data-i18n="form.role_other">Other</option></select>
     </div>
   </div>
-
-  <div class="form-field">
-    <label for="org" data-i18n="form.org_label">Organization / Institution <span style="font-weight:400;text-transform:none;color:var(--doux);">(optional)</span></label>
-    <input type="text" id="org" name="organization" data-i18n-placeholder="form.org" placeholder="e.g. University Hospital, Ministry of Health, WHO..."/>
-  </div>
-
+  <div class="form-field"><label for="org" data-i18n="form.org_label">Organization / Institution <span style="font-weight:400;text-transform:none;color:var(--doux);">(optional)</span></label><input type="text" id="org" name="organization" data-i18n-placeholder="form.org" placeholder="e.g. University Hospital, Ministry of Health, WHO..."/></div>
   <div class="form-field">
     <label for="interest" data-i18n="form.interest_label">Your main interest <span class="req">*</span></label>
-    <select id="interest" name="interest" required data-i18n-placeholder="form.interest">
-      <option value="" disabled selected data-i18n="form.interest_select">What brings you here?</option>
-      <option value="Read the book" data-i18n="form.interest_read">Read the book</option>
-      <option value="License AudioForm technology" data-i18n="form.interest_audioform">License AudioForm technology</option>
-      <option value="License Doubai platform" data-i18n="form.interest_doubai">License Doubai platform</option>
-      <option value="Institutional partnership" data-i18n="form.interest_partner">Institutional partnership</option>
-      <option value="Academic collaboration" data-i18n="form.interest_academic">Academic collaboration</option>
-      <option value="Media / Press inquiry" data-i18n="form.interest_media">Media / Press inquiry</option>
-      <option value="Other" data-i18n="form.interest_other">Other</option>
-    </select>
+    <select id="interest" name="interest" required><option value="" disabled selected data-i18n="form.interest_select">What brings you here?</option><option value="Read the book" data-i18n="form.interest_read">Read the book</option><option value="License AudioForm technology" data-i18n="form.interest_audioform">License AudioForm technology</option><option value="License Doubai platform" data-i18n="form.interest_doubai">License Doubai platform</option><option value="Institutional partnership" data-i18n="form.interest_partner">Institutional partnership</option><option value="Academic collaboration" data-i18n="form.interest_academic">Academic collaboration</option><option value="Media / Press inquiry" data-i18n="form.interest_media">Media / Press inquiry</option><option value="Other" data-i18n="form.interest_other">Other</option></select>
   </div>
-
-  <div class="form-field">
-    <label for="message" data-i18n="form.message_label">Message <span style="font-weight:400;text-transform:none;color:var(--doux);">(optional)</span></label>
-    <textarea id="message" name="message" rows="3" data-i18n-placeholder="form.message" placeholder="Tell us about your interest, your project, or any question..."></textarea>
-  </div>
-
+  <div class="form-field"><label for="message" data-i18n="form.message_label">Message <span style="font-weight:400;text-transform:none;color:var(--doux);">(optional)</span></label><textarea id="message" name="message" rows="3" data-i18n-placeholder="form.message" placeholder="Tell us about your interest, your project, or any question..."></textarea></div>
   <input type="hidden" name="_subject" value="New Priority List Request — Return of Diaspora Doctors"/>
-  
   <button type="submit" class="btn-primary" id="submitBtn" data-i18n="form.button">Send Me the Blueprint →</button>
   <p class="form-privacy" data-i18n="form.privacy">🔒 Your information is secure. We never share your data.</p>
 </form>
-
 <div class="form-success" id="formSuccess">
   <div class="check-icon">✓</div>
   <h3 data-i18n="form.success_title">You're on the list!</h3>
@@ -410,7 +316,6 @@ section{padding:4rem 1.5rem;}
   <a href="assets/return-readiness-checklist.pdf" download class="btn-primary" style="display:inline-block;margin-top:1.5rem;text-decoration:none;" data-i18n="form.download_btn">📥 Download your Checklist (PDF)</a>
   <p style="margin-top:1.2rem;font-size:.85rem;color:var(--doux);" data-i18n="form.success_email">A confirmation has also been sent to your email.</p>
 </div>
-
 </div>
 </section>
 
@@ -430,8 +335,7 @@ section{padding:4rem 1.5rem;}
 const translations = {
   en: {
     "nav.inventions": "Inventions", "nav.publications": "Publications", "nav.bio": "Bio", "nav.partners": "Partners", "nav.contact": "Contact Us",
-    "hero.tag": "Johns Hopkins University Press · 2026",
-    "hero.title": "The Return of Diaspora<br/><em>Doctors</em>",
+    "hero.tag": "Johns Hopkins University Press · 2026", "hero.title": "The Return of Diaspora<br/><em>Doctors</em>",
     "hero.sub": "You've had the dream of going home. Here is the practical roadmap to make it happen — physically and virtually. Revolutionizing African healthcare with ICT and AI.",
     "hero.cta1": "Get the Free Executive Summary", "hero.cta2": "Discover the 4 inventions",
     "hero.stat1": "Interconnected Inventions", "hero.stat2": "University Press", "hero.stat3": "Powered Framework",
@@ -469,19 +373,15 @@ const translations = {
     "form.interest_academic": "Academic collaboration", "form.interest_media": "Media / Press inquiry", "form.interest_other": "Other",
     "form.button": "Send Me the Blueprint →",
     "form.privacy": "🔒 Your information is secure. We never share your data.",
-    "form.sending": "Sending…",
-    "form.error": "Something went wrong. Please try again or write directly to wilsoncevito@tresor-health.com",
-    "form.success_title": "You're on the list!",
-    "form.success_text": "Thank you for your interest. You will receive the 5-Page Return Readiness Checklist shortly at the email address you provided.",
-    "form.download_btn": "📥 Download your Checklist (PDF)",
-    "form.success_email": "A confirmation has also been sent to your email.",
+    "form.sending": "Sending…", "form.error": "Something went wrong. Please try again or write directly to wilsoncevito@tresor-health.com",
+    "form.success_title": "You're on the list!", "form.success_text": "Thank you for your interest. You will receive the 5-Page Return Readiness Checklist shortly at the email address you provided.",
+    "form.download_btn": "📥 Download your Checklist (PDF)", "form.success_email": "A confirmation has also been sent to your email.",
     "footer.copy": "© 2026 Tresor Health · Cevito Wilson · All rights reserved.",
     "footer.home": "Home", "footer.book": "The Book", "footer.bio": "Bio", "footer.contact": "Contact"
   },
   fr: {
     "nav.inventions": "Inventions", "nav.publications": "Publications", "nav.bio": "Bio", "nav.partners": "Partenaires", "nav.contact": "Nous Contacter",
-    "hero.tag": "Johns Hopkins University Press · 2026",
-    "hero.title": "Le Retour des Médecins<br/><em>de la Diaspora</em>",
+    "hero.tag": "Johns Hopkins University Press · 2026", "hero.title": "Le Retour des Médecins<br/><em>de la Diaspora</em>",
     "hero.sub": "Vous avez rêvé de rentrer. Voici la feuille de route pratique pour y parvenir — physiquement et virtuellement. Révolutionner la santé africaine par les TIC et l'IA.",
     "hero.cta1": "Recevoir le Résumé Gratuit", "hero.cta2": "Découvrir les 4 inventions",
     "hero.stat1": "Inventions Interconnectées", "hero.stat2": "University Press", "hero.stat3": "Cadre Piloté par l'IA",
@@ -519,19 +419,14 @@ const translations = {
     "form.interest_academic": "Collaboration académique", "form.interest_media": "Demande média / presse", "form.interest_other": "Autre",
     "form.button": "Recevoir la Feuille de Route →",
     "form.privacy": "🔒 Vos informations sont sécurisées. Nous ne partageons jamais vos données.",
-    "form.sending": "Envoi en cours…",
-    "form.error": "Une erreur est survenue. Veuillez réessayer ou écrire directement à wilsoncevito@tresor-health.com",
-    "form.success_title": "Vous êtes sur la liste !",
-    "form.success_text": "Merci pour votre intérêt. Vous recevrez sous peu la Checklist de Préparation au Retour (5 pages) à l'adresse email indiquée.",
-    "form.download_btn": "📥 Télécharger votre Checklist (PDF)",
-    "form.success_email": "Une confirmation a également été envoyée à votre email.",
+    "form.sending": "Envoi en cours…", "form.error": "Une erreur est survenue. Veuillez réessayer ou écrire directement à wilsoncevito@tresor-health.com",
+    "form.success_title": "Vous êtes sur la liste !", "form.success_text": "Merci pour votre intérêt. Vous recevrez sous peu la Checklist de Préparation au Retour (5 pages) à l'adresse email indiquée.",
+    "form.download_btn": "📥 Télécharger votre Checklist (PDF)", "form.success_email": "Une confirmation a également été envoyée à votre email.",
     "footer.copy": "© 2026 Tresor Health · Cevito Wilson · Tous droits réservés.",
     "footer.home": "Accueil", "footer.book": "Le Livre", "footer.bio": "Bio", "footer.contact": "Contact"
   }
 };
-
 let currentLang = 'en';
-
 function setLanguage(lang) {
   currentLang = lang;
   document.documentElement.lang = lang;
@@ -544,62 +439,38 @@ function setLanguage(lang) {
     const key = el.dataset.i18nPlaceholder;
     if (translations[lang] && translations[lang][key]) el.placeholder = translations[lang][key];
   });
-  document.title = lang === 'en'
-    ? 'The Return of Diaspora Doctors · Cevito Wilson | Tresor Health'
-    : 'Le Retour des Médecins de la Diaspora · Cevito Wilson | Tresor Health';
+  document.title = lang === 'en' ? 'The Return of Diaspora Doctors · Cevito Wilson | Tresor Health' : 'Le Retour des Médecins de la Diaspora · Cevito Wilson | Tresor Health';
   localStorage.setItem('tresor_lang', lang);
 }
-
 document.addEventListener('DOMContentLoaded', () => setLanguage(localStorage.getItem('tresor_lang') || 'en'));
-
 const obs = new IntersectionObserver(e => {
   e.forEach((en, i) => { if (en.isIntersecting) setTimeout(() => en.target.classList.add('visible'), i * 80); });
 }, { threshold: .08 });
 document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
-
 const form = document.getElementById('bookForm');
 const submitBtn = document.getElementById('submitBtn');
 const formSuccess = document.getElementById('formSuccess');
-
 form.addEventListener('submit', async function(e) {
   e.preventDefault();
-  
   const honeypot = form.querySelector('input[name="_gotcha"]');
   if (honeypot && honeypot.value) return;
-  
   const data = new FormData(form);
-  
   const originalText = submitBtn.innerHTML;
   submitBtn.innerHTML = translations[currentLang]['form.sending'];
   submitBtn.disabled = true;
   submitBtn.style.opacity = '0.7';
-  
   try {
-    const response = await fetch(form.action, {
-      method: 'POST',
-      body: data,
-      headers: { 'Accept': 'application/json' }
-    });
-    
-    if (response.ok) {
-      form.style.display = 'none';
-      formSuccess.classList.add('show');
-    } else {
-      throw new Error('Formspree error');
-    }
+    const response = await fetch(form.action, { method: 'POST', body: data, headers: { 'Accept': 'application/json' } });
+    if (response.ok) { form.style.display = 'none'; formSuccess.classList.add('show'); } else { throw new Error('Formspree error'); }
   } catch (error) {
     alert(translations[currentLang]['form.error']);
-    submitBtn.innerHTML = originalText;
-    submitBtn.disabled = false;
-    submitBtn.style.opacity = '1';
+    submitBtn.innerHTML = originalText; submitBtn.disabled = false; submitBtn.style.opacity = '1';
   }
 });
-
 function toggleMenu() {
   document.getElementById('mobileMenu').classList.toggle('open');
   document.getElementById('mobileOverlay').classList.toggle('open');
 }
-// Fermer le menu quand on clique sur un lien
 document.querySelectorAll('.mobile-menu .nav-link').forEach(link => {
   link.addEventListener('click', toggleMenu);
 });

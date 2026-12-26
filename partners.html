@@ -91,29 +91,6 @@ footer{background:#0f2218;padding:3rem 3rem 2rem;border-top:1px solid rgba(201,1
 @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
 .reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease;}
 .reveal.visible{opacity:1;transform:translateY(0);}
-
-/* ===== MENU HAMBURGER MOBILE ===== */
-.hamburger{display:none;background:none;border:none;color:var(--or-c);font-size:1.8rem;cursor:pointer;padding:.4rem .6rem;}
-.mobile-menu{position:fixed;top:0;right:-100%;width:280px;height:100vh;background:var(--vert);z-index:300;padding:5rem 2rem 2rem;transition:right .35s ease;box-shadow:-10px 0 40px rgba(0,0,0,.4);}
-.mobile-menu.open{right:0;}
-.mobile-menu .close-btn{position:absolute;top:1.2rem;right:1.2rem;background:none;border:none;color:var(--or-c);font-size:1.8rem;cursor:pointer;}
-.mobile-menu .nav-link{display:block;color:rgba(255,255,255,.85);font-size:1rem;padding:1rem 0;border-bottom:1px solid rgba(201,168,76,.15);text-transform:none;letter-spacing:.02em;}
-.mobile-menu .nav-link.active{color:var(--or-c);font-weight:600;}
-.mobile-overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:250;opacity:0;pointer-events:none;transition:opacity .3s;}
-.mobile-overlay.open{opacity:1;pointer-events:auto;}
-@media(max-width:900px){
-nav{padding:1rem 1.5rem;}
-.nav-links{display:none;}
-.hamburger{display:block;}
-section{padding:3rem 1.5rem;}
-.hero-content{padding:0 1.5rem;}
-.tech-grid{grid-template-columns:1fr;}
-.steps-grid{grid-template-columns:repeat(2,1fr);}
-.why-grid{grid-template-columns:1fr;}
-.footer-bottom{flex-direction:column;gap:1rem;text-align:center;}
-.footer-legal{text-align:center;}
-}
-
 .lic-bg{background:var(--blanc);}
 .lic-block{margin-top:3rem;}
 .lic-block h3{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:400;color:var(--vert);margin-bottom:.5rem;}
@@ -124,6 +101,29 @@ section{padding:3rem 1.5rem;}
 .lic-table td{padding:.9rem 1.2rem;border-top:1px solid var(--border);color:var(--doux);line-height:1.6;vertical-align:top;font-weight:300;}
 .lic-table td.fld{color:var(--vert);font-weight:600;width:24%;}
 .lic-table tr:nth-child(even) td{background:rgba(245,240,232,.45);}
+/* ===== MENU HAMBURGER MOBILE ===== */
+.hamburger{display:none;background:none;border:none;color:var(--or-c);font-size:2rem;cursor:pointer;padding:.4rem;line-height:1;z-index:210;}
+.mobile-menu{position:fixed;top:0;right:-100%;width:280px;height:100vh;background:var(--vert);z-index:300;padding:5rem 2rem 2rem;transition:right .35s ease;box-shadow:-10px 0 40px rgba(0,0,0,.4);overflow-y:auto;}
+.mobile-menu.open{right:0;}
+.mobile-menu .close-btn{position:absolute;top:1.2rem;right:1.2rem;background:none;border:none;color:var(--or-c);font-size:1.8rem;cursor:pointer;}
+.mobile-menu .nav-link{display:block;color:rgba(255,255,255,.85);font-size:1rem;padding:1rem 0;border-bottom:1px solid rgba(201,168,76,.15);text-transform:none;letter-spacing:.02em;}
+.mobile-menu .nav-link.active{color:var(--or-c);font-weight:600;}
+.mobile-overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:250;opacity:0;pointer-events:none;transition:opacity .3s;}
+.mobile-overlay.open{opacity:1;pointer-events:auto;}
+@media(max-width:900px){
+nav{padding:.8rem 1rem;}
+.nav-links{display:none;}
+.hamburger{display:block !important;}
+.lang-switch{display:none !important;}
+.btn-connexion{display:none !important;}
+section{padding:3rem 1.5rem;}
+.hero-content{padding:0 1.5rem;}
+.tech-grid{grid-template-columns:1fr;}
+.steps-grid{grid-template-columns:repeat(2,1fr);}
+.why-grid{grid-template-columns:1fr;}
+.footer-bottom{flex-direction:column;gap:1rem;text-align:center;}
+.footer-legal{text-align:center;}
+}
 </style>
 </head>
 <body>
@@ -156,7 +156,6 @@ section{padding:3rem 1.5rem;}
 <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact Us</a>
 </div>
 
-
 <section class="hero">
 <div class="hero-bg"></div>
 <div class="hero-dots"></div>
@@ -175,30 +174,10 @@ section{padding:3rem 1.5rem;}
 <p data-i18n="overview.intro">Our proprietary solutions are designed to address the structural challenges of healthcare systems. Two are described in a forthcoming book, and two are available for immediate industrial licensing.</p>
 </div>
 <div class="tech-grid">
-<div class="tech-card reveal">
-<div class="tech-icon">🧠</div>
-<h3>Afrocognis</h3>
-<span class="tech-status status-locked" data-i18n="tech.locked">Book Content</span>
-<p data-i18n="afrocognis.desc">A cognitive inference engine adapted to African epidemiological contexts. Described in the book <em>"The Return of Diaspora Doctors"</em>, published by Johns Hopkins University Press.</p>
-</div>
-<div class="tech-card reveal">
-<div class="tech-icon">🏥</div>
-<h3>AVH System</h3>
-<span class="tech-status status-locked" data-i18n="tech.locked">Book Content</span>
-<p data-i18n="avh.desc">A Hospital Virtualization Architecture for decentralized resource management. Described in the book <em>"The Return of Diaspora Doctors"</em>.</p>
-</div>
-<div class="tech-card reveal">
-<div class="tech-icon">🎙️</div>
-<h3>AudioForm</h3>
-<span class="tech-status status-available" data-i18n="tech.available">Available for Licensing</span>
-<p data-i18n="audioform.desc">An intelligent voice interface enabling automatic entry of medical records and patient triage via voice command, even in low-connectivity areas.</p>
-</div>
-<div class="tech-card reveal">
-<div class="tech-icon">💊</div>
-<h3>Doubai</h3>
-<span class="tech-status status-available" data-i18n="tech.available">Available for Licensing</span>
-<p data-i18n="doubai.desc">An AI-powered predictive platform for maternal and infant health, using transfer learning and contextual adaptation to forecast risks and optimize referrals.</p>
-</div>
+<div class="tech-card reveal"><div class="tech-icon">🧠</div><h3>Afrocognis</h3><span class="tech-status status-locked" data-i18n="tech.locked">Book Content</span><p data-i18n="afrocognis.desc">A cognitive inference engine adapted to African epidemiological contexts. Described in the book <em>"The Return of Diaspora Doctors"</em>, published by Johns Hopkins University Press.</p></div>
+<div class="tech-card reveal"><div class="tech-icon">🏥</div><h3>AVH System</h3><span class="tech-status status-locked" data-i18n="tech.locked">Book Content</span><p data-i18n="avh.desc">A Hospital Virtualization Architecture for decentralized resource management. Described in the book <em>"The Return of Diaspora Doctors"</em>.</p></div>
+<div class="tech-card reveal"><div class="tech-icon">🎙️</div><h3>AudioForm</h3><span class="tech-status status-available" data-i18n="tech.available">Available for Licensing</span><p data-i18n="audioform.desc">An intelligent voice interface enabling automatic entry of medical records and patient triage via voice command, even in low-connectivity areas.</p></div>
+<div class="tech-card reveal"><div class="tech-icon">💊</div><h3>Doubai</h3><span class="tech-status status-available" data-i18n="tech.available">Available for Licensing</span><p data-i18n="doubai.desc">An AI-powered predictive platform for maternal and infant health, using transfer learning and contextual adaptation to forecast risks and optimize referrals.</p></div>
 </div>
 </div>
 </section>
@@ -257,26 +236,10 @@ section{padding:3rem 1.5rem;}
 <p data-i18n="process.intro">Our structured approach ensures mutual protection of intellectual property while enabling productive technical discussions.</p>
 </div>
 <div class="steps-grid">
-<div class="step-card reveal">
-<div class="step-num">1</div>
-<h4 data-i18n="step1.title">Initial Contact</h4>
-<p data-i18n="step1.desc">Present your organization and strategic objectives. We assess alignment and potential synergies.</p>
-</div>
-<div class="step-card reveal">
-<div class="step-num">2</div>
-<h4 data-i18n="step2.title">NDA Signature</h4>
-<p data-i18n="step2.desc">Mutual protection of confidential information through a standard Non-Disclosure Agreement.</p>
-</div>
-<div class="step-card reveal">
-<div class="step-num">3</div>
-<h4 data-i18n="step3.title">Technical Presentation</h4>
-<p data-i18n="step3.desc">Access to detailed specifications, patent claims, and technical documentation under NDA.</p>
-</div>
-<div class="step-card reveal">
-<div class="step-num">4</div>
-<h4 data-i18n="step4.title">Negotiation</h4>
-<p data-i18n="step4.desc">Discussion of licensing terms, partnership structure, or co-development agreements.</p>
-</div>
+<div class="step-card reveal"><div class="step-num">1</div><h4 data-i18n="step1.title">Initial Contact</h4><p data-i18n="step1.desc">Present your organization and strategic objectives. We assess alignment and potential synergies.</p></div>
+<div class="step-card reveal"><div class="step-num">2</div><h4 data-i18n="step2.title">NDA Signature</h4><p data-i18n="step2.desc">Mutual protection of confidential information through a standard Non-Disclosure Agreement.</p></div>
+<div class="step-card reveal"><div class="step-num">3</div><h4 data-i18n="step3.title">Technical Presentation</h4><p data-i18n="step3.desc">Access to detailed specifications, patent claims, and technical documentation under NDA.</p></div>
+<div class="step-card reveal"><div class="step-num">4</div><h4 data-i18n="step4.title">Negotiation</h4><p data-i18n="step4.desc">Discussion of licensing terms, partnership structure, or co-development agreements.</p></div>
 </div>
 </div>
 </section>
@@ -286,22 +249,10 @@ section{padding:3rem 1.5rem;}
 <div class="section-tag" data-i18n="why.tag">Why Partner With Us</div>
 <h2 data-i18n="why.title">Strategic advantages <em>for your organization</em></h2>
 <div class="why-grid">
-<div class="why-card reveal">
-<h4 data-i18n="why1.title">Published Work</h4>
-<p data-i18n="why1.desc">Our work is described in the book <em>"The Return of Diaspora Doctors"</em>, published by Johns Hopkins University Press.</p>
-</div>
-<div class="why-card reveal">
-<h4 data-i18n="why2.title">Patent Protection</h4>
-<p data-i18n="why2.desc">Intellectual property protected by international PCT patent filings, ensuring exclusive rights and legal security for licensees.</p>
-</div>
-<div class="why-card reveal">
-<h4 data-i18n="why3.title">Market Adaptation</h4>
-<p data-i18n="why3.desc">Solutions specifically designed for emerging markets and adapted to the constraints of developing healthcare systems.</p>
-</div>
-<div class="why-card reveal">
-<h4 data-i18n="why4.title">Technical Expertise</h4>
-<p data-i18n="why4.desc">Experienced technical team in healthcare ICT and AI, with deep understanding of both technology and clinical workflows.</p>
-</div>
+<div class="why-card reveal"><h4 data-i18n="why1.title">Published Work</h4><p data-i18n="why1.desc">Our work is described in the book <em>"The Return of Diaspora Doctors"</em>, published by Johns Hopkins University Press.</p></div>
+<div class="why-card reveal"><h4 data-i18n="why2.title">Patent Protection</h4><p data-i18n="why2.desc">Intellectual property protected by international PCT patent filings, ensuring exclusive rights and legal security for licensees.</p></div>
+<div class="why-card reveal"><h4 data-i18n="why3.title">Market Adaptation</h4><p data-i18n="why3.desc">Solutions specifically designed for emerging markets and adapted to the constraints of developing healthcare systems.</p></div>
+<div class="why-card reveal"><h4 data-i18n="why4.title">Technical Expertise</h4><p data-i18n="why4.desc">Experienced technical team in healthcare ICT and AI, with deep understanding of both technology and clinical workflows.</p></div>
 </div>
 </div>
 </section>
@@ -314,11 +265,7 @@ section{padding:3rem 1.5rem;}
 <p data-i18n="cta.intro">Contact us to discuss licensing, co-development, or regional deployment partnerships. We look forward to exploring how our technologies can support your strategic objectives.</p>
 <a href="mailto:wilsoncevito@tresor-health.com?subject=Partnership%20Inquiry%20-%20Tresor%20Health" class="cta-email" data-i18n="cta.button">📧 wilsoncevito@tresor-health.com</a>
 <div class="cta-info">
-<p data-i18n="cta.info"><strong>Please include in your message:</strong><br/>
-• Your organization name<br/>
-• Industry sector<br/>
-• Type of partnership envisioned (licensing, co-development, deployment)<br/>
-• Target geographic region</p>
+<p data-i18n="cta.info"><strong>Please include in your message:</strong><br/>• Your organization name<br/>• Industry sector<br/>• Type of partnership envisioned (licensing, co-development, deployment)<br/>• Target geographic region</p>
 </div>
 </div>
 </div>
@@ -334,7 +281,7 @@ section{padding:3rem 1.5rem;}
 <script>
 const translations = {
   en: {
-    "nav.inventions": "Inventions", "nav.publications": "Publications", "nav.partners": "Partners", "nav.contact": "Contact Us",
+    "nav.inventions": "Inventions", "nav.publications": "Publications", "nav.bio": "Bio", "nav.partners": "Partners", "nav.contact": "Contact Us", "nav.licensing": "Licensing",
     "hero.tag": "Technology Partnerships", "hero.title": "Partner with us to <em>transform healthcare</em>",
     "hero.sub": "Explore our patented ICT and AI solutions designed to address structural challenges in healthcare systems.",
     "overview.tag": "Technology Portfolio", "overview.title": "Four patented inventions<br/><em>to transform healthcare</em>",
@@ -358,98 +305,40 @@ const translations = {
     "cta.intro": "Contact us to discuss licensing, co-development, or regional deployment partnerships. We look forward to exploring how our technologies can support your strategic objectives.",
     "cta.button": "📧 wilsoncevito@tresor-health.com",
     "cta.info": "<strong>Please include in your message:</strong><br/>• Your organization name<br/>• Industry sector<br/>• Type of partnership envisioned (licensing, co-development, deployment)<br/>• Target geographic region",
-    "lic.tag": "Licensing Options",
-    "lic.title": "Licensing by <em>field of use and region</em>",
-    "af.title": "AudioForm: fields of use",
-    "af.intro": "AudioForm can be licensed separately in each field of use below, and within each field by region.",
-    "db.title": "Doubai: licensing by region",
-    "db.intro": "Doubai addresses one field, maternal health, so it is licensed by region. Each regional license adapts the model to the women it serves.",
-    "th.field": "Field of use",
-    "th.uses": "Example uses",
-    "th.lic": "Typical licensees",
-    "th.region": "Region",
-    "th.women": "Women served",
-    "th.partners": "Typical partners",
-    "nav.licensing": "Licensing",
-    "af.1.f": "Clinical care",
-    "af.1.u": "Patient intake, consultations across a language barrier, support for foreign-trained doctors",
-    "af.1.l": "Hospitals, electronic health record vendors, telehealth platforms",
-    "af.2.f": "Community and public health",
-    "af.2.u": "Health surveys, community health worker follow-up, vaccination, disease surveillance",
-    "af.2.l": "Ministries of health, data collection platforms, health NGOs",
-    "af.3.f": "Health insurance and social protection",
-    "af.3.u": "Enrollment in universal health coverage, claims, mutual health schemes",
-    "af.3.l": "Public health insurers, mutual schemes, health insurers",
-    "af.4.f": "Banking, microfinance and mobile money",
-    "af.4.u": "Account opening, identity checks (KYC), loan applications",
-    "af.4.l": "Banks, microfinance institutions, mobile money operators",
-    "af.5.f": "Insurance (non-health)",
-    "af.5.u": "Claims, agricultural insurance",
-    "af.5.l": "Insurers, reinsurers",
-    "af.6.f": "Telecommunications",
-    "af.6.u": "SIM card registration",
-    "af.6.l": "Mobile network operators",
-    "af.7.f": "Identity, civil registration and elections",
-    "af.7.u": "Birth registration, census, voter registration",
-    "af.7.l": "Governments, digital identity integrators",
-    "af.8.f": "Immigration, asylum and borders",
-    "af.8.u": "Visa and asylum applications, refugee registration",
-    "af.8.l": "Immigration authorities, consulates, refugee agencies, public IT contractors",
-    "af.9.f": "Justice and public safety",
-    "af.9.u": "Complaints, witness statements, legal aid",
-    "af.9.l": "Justice ministries, police, law firms, legal aid NGOs",
-    "af.10.f": "Government services",
-    "af.10.u": "Administrative procedures, tax, municipal services",
-    "af.10.l": "Governments, local authorities, e-government providers",
-    "af.11.f": "Humanitarian aid",
-    "af.11.u": "Beneficiary registration, aid distribution",
-    "af.11.l": "UN agencies, international NGOs",
-    "af.12.f": "Research and clinical trials",
-    "af.12.u": "Informed consent by voice, multilingual questionnaires",
-    "af.12.l": "Pharmaceutical companies, contract research organizations, survey institutes",
-    "af.13.f": "Agriculture",
-    "af.13.u": "Farm surveys, cooperatives, agricultural credit",
-    "af.13.l": "Agribusiness, cooperatives, development programs",
-    "af.14.f": "Education",
-    "af.14.u": "Enrollment, literacy programs, oral assessments",
-    "af.14.l": "Education ministries, education platforms",
-    "af.15.f": "Employment and human resources",
-    "af.15.u": "Recruitment, onboarding, migrant workers",
-    "af.15.l": "Employment agencies, large employers",
-    "af.16.f": "Accessibility",
-    "af.16.u": "People with visual impairments, older or low-literacy users",
-    "af.16.l": "Disability organizations, software vendors, public services",
-    "af.17.f": "Customer service",
-    "af.17.u": "Voice forms and requests by phone, contact centers",
-    "af.17.l": "Contact center operators, large companies",
-    "db.1.f": "West and Central Africa (francophone)",
-    "db.1.u": "Women in urban and rural areas reached by community health programs",
-    "db.1.l": "Ministries of health, national health insurance schemes, maternal health NGOs",
-    "db.2.f": "West Africa (anglophone)",
-    "db.2.u": "Same, in English-speaking health systems",
-    "db.2.l": "Ministries of health, maternal health programs, private health networks",
-    "db.3.f": "East Africa",
-    "db.3.u": "Same, with regional data and languages",
-    "db.3.l": "Ministries of health, regional health programs, foundations",
-    "db.4.f": "Southern Africa",
-    "db.4.u": "Same, with regional data and languages",
-    "db.4.l": "Ministries of health, private and public health systems",
-    "db.5.f": "North America",
-    "db.5.u": "Women of African descent and other underserved women",
-    "db.5.l": "Health systems, insurers, maternal health programs",
-    "db.6.f": "Europe",
-    "db.6.u": "Women of African descent and migrant women",
-    "db.6.l": "Hospitals, public health agencies",
-    "db.7.f": "Latin America and the Caribbean",
-    "db.7.u": "Women of African descent",
-    "db.7.l": "Ministries of health, regional health programs",
-    "db.8.f": "Other underserved populations",
-    "db.8.u": "Populations underrepresented in existing clinical data",
-    "db.8.l": "Health systems and programs serving them",
+    "lic.tag": "Licensing Options", "lic.title": "Licensing by <em>field of use and region</em>",
+    "af.title": "AudioForm: fields of use", "af.intro": "AudioForm can be licensed separately in each field of use below, and within each field by region.",
+    "db.title": "Doubai: licensing by region", "db.intro": "Doubai addresses one field, maternal health, so it is licensed by region. Each regional license adapts the model to the women it serves.",
+    "th.field": "Field of use", "th.uses": "Example uses", "th.lic": "Typical licensees",
+    "th.region": "Region", "th.women": "Women served", "th.partners": "Typical partners",
+    "af.1.f": "Clinical care", "af.1.u": "Patient intake, consultations across a language barrier, support for foreign-trained doctors", "af.1.l": "Hospitals, electronic health record vendors, telehealth platforms",
+    "af.2.f": "Community and public health", "af.2.u": "Health surveys, community health worker follow-up, vaccination, disease surveillance", "af.2.l": "Ministries of health, data collection platforms, health NGOs",
+    "af.3.f": "Health insurance and social protection", "af.3.u": "Enrollment in universal health coverage, claims, mutual health schemes", "af.3.l": "Public health insurers, mutual schemes, health insurers",
+    "af.4.f": "Banking, microfinance and mobile money", "af.4.u": "Account opening, identity checks (KYC), loan applications", "af.4.l": "Banks, microfinance institutions, mobile money operators",
+    "af.5.f": "Insurance (non-health)", "af.5.u": "Claims, agricultural insurance", "af.5.l": "Insurers, reinsurers",
+    "af.6.f": "Telecommunications", "af.6.u": "SIM card registration", "af.6.l": "Mobile network operators",
+    "af.7.f": "Identity, civil registration and elections", "af.7.u": "Birth registration, census, voter registration", "af.7.l": "Governments, digital identity integrators",
+    "af.8.f": "Immigration, asylum and borders", "af.8.u": "Visa and asylum applications, refugee registration", "af.8.l": "Immigration authorities, consulates, refugee agencies, public IT contractors",
+    "af.9.f": "Justice and public safety", "af.9.u": "Complaints, witness statements, legal aid", "af.9.l": "Justice ministries, police, law firms, legal aid NGOs",
+    "af.10.f": "Government services", "af.10.u": "Administrative procedures, tax, municipal services", "af.10.l": "Governments, local authorities, e-government providers",
+    "af.11.f": "Humanitarian aid", "af.11.u": "Beneficiary registration, aid distribution", "af.11.l": "UN agencies, international NGOs",
+    "af.12.f": "Research and clinical trials", "af.12.u": "Informed consent by voice, multilingual questionnaires", "af.12.l": "Pharmaceutical companies, contract research organizations, survey institutes",
+    "af.13.f": "Agriculture", "af.13.u": "Farm surveys, cooperatives, agricultural credit", "af.13.l": "Agribusiness, cooperatives, development programs",
+    "af.14.f": "Education", "af.14.u": "Enrollment, literacy programs, oral assessments", "af.14.l": "Education ministries, education platforms",
+    "af.15.f": "Employment and human resources", "af.15.u": "Recruitment, onboarding, migrant workers", "af.15.l": "Employment agencies, large employers",
+    "af.16.f": "Accessibility", "af.16.u": "People with visual impairments, older or low-literacy users", "af.16.l": "Disability organizations, software vendors, public services",
+    "af.17.f": "Customer service", "af.17.u": "Voice forms and requests by phone, contact centers", "af.17.l": "Contact center operators, large companies",
+    "db.1.f": "West and Central Africa (francophone)", "db.1.u": "Women in urban and rural areas reached by community health programs", "db.1.l": "Ministries of health, national health insurance schemes, maternal health NGOs",
+    "db.2.f": "West Africa (anglophone)", "db.2.u": "Same, in English-speaking health systems", "db.2.l": "Ministries of health, maternal health programs, private health networks",
+    "db.3.f": "East Africa", "db.3.u": "Same, with regional data and languages", "db.3.l": "Ministries of health, regional health programs, foundations",
+    "db.4.f": "Southern Africa", "db.4.u": "Same, with regional data and languages", "db.4.l": "Ministries of health, private and public health systems",
+    "db.5.f": "North America", "db.5.u": "Women of African descent and other underserved women", "db.5.l": "Health systems, insurers, maternal health programs",
+    "db.6.f": "Europe", "db.6.u": "Women of African descent and migrant women", "db.6.l": "Hospitals, public health agencies",
+    "db.7.f": "Latin America and the Caribbean", "db.7.u": "Women of African descent", "db.7.l": "Ministries of health, regional health programs",
+    "db.8.f": "Other underserved populations", "db.8.u": "Populations underrepresented in existing clinical data", "db.8.l": "Health systems and programs serving them",
     "footer.legal": "Afrocognis and AVH inventions are described in the book <em>\"The Return of Diaspora Doctors\"</em>. AudioForm and Doubai are available for industrial licensing."
   },
   fr: {
-    "nav.inventions": "Inventions", "nav.publications": "Publications", "nav.partners": "Partenaires", "nav.contact": "Nous Contacter",
+    "nav.inventions": "Inventions", "nav.publications": "Publications", "nav.bio": "Bio", "nav.partners": "Partenaires", "nav.contact": "Nous Contacter", "nav.licensing": "Licences",
     "hero.tag": "Partenariats Technologiques", "hero.title": "Devenez partenaire pour <em>transformer la santé</em>",
     "hero.sub": "Découvrez nos solutions ICT et IA brevetées conçues pour répondre aux défis structurels des systèmes de santé.",
     "overview.tag": "Portefeuille Technologique", "overview.title": "Quatre inventions brevetées<br/><em>pour transformer la santé</em>",
@@ -473,94 +362,36 @@ const translations = {
     "cta.intro": "Contactez-nous pour discuter de licensing, de co-développement ou de partenariats de déploiement régional. Nous sommes impatients d'explorer comment nos technologies peuvent soutenir vos objectifs stratégiques.",
     "cta.button": "📧 wilsoncevito@tresor-health.com",
     "cta.info": "<strong>Merci d'inclure dans votre message :</strong><br/>• Nom de votre organisation<br/>• Secteur d'activité<br/>• Type de partenariat envisagé (licensing, co-développement, déploiement)<br/>• Région géographique ciblée",
-    "lic.tag": "Options de Licence",
-    "lic.title": "Licences par <em>domaine d'usage et par région</em>",
-    "af.title": "AudioForm : domaines d'usage",
-    "af.intro": "AudioForm peut être licencié séparément dans chacun des domaines d'usage ci-dessous, et dans chaque domaine par région.",
-    "db.title": "Doubai : licences par région",
-    "db.intro": "Doubai couvre un seul domaine, la santé maternelle, et est donc licencié par région. Chaque licence régionale adapte le modèle aux femmes qu'elle dessert.",
-    "th.field": "Domaine d'usage",
-    "th.uses": "Exemples d'usage",
-    "th.lic": "Licenciés types",
-    "th.region": "Région",
-    "th.women": "Femmes concernées",
-    "th.partners": "Partenaires types",
-    "nav.licensing": "Licences",
-    "af.1.f": "Soins cliniques",
-    "af.1.u": "Accueil des patients, consultations malgré la barrière linguistique, soutien aux médecins formés à l'étranger",
-    "af.1.l": "Hôpitaux, éditeurs de dossiers médicaux électroniques, plateformes de télésanté",
-    "af.2.f": "Santé communautaire et publique",
-    "af.2.u": "Enquêtes de santé, suivi par les agents de santé communautaires, vaccination, surveillance des maladies",
-    "af.2.l": "Ministères de la santé, plateformes de collecte de données, ONG de santé",
-    "af.3.f": "Assurance maladie et protection sociale",
-    "af.3.u": "Inscription à la couverture santé universelle, remboursements, mutuelles de santé",
-    "af.3.l": "Assureurs santé publics, mutuelles, assureurs santé",
-    "af.4.f": "Banque, microfinance et mobile money",
-    "af.4.u": "Ouverture de compte, vérification d'identité (KYC), demandes de prêt",
-    "af.4.l": "Banques, institutions de microfinance, opérateurs de mobile money",
-    "af.5.f": "Assurance (hors santé)",
-    "af.5.u": "Déclaration de sinistres, assurance agricole",
-    "af.5.l": "Assureurs, réassureurs",
-    "af.6.f": "Télécommunications",
-    "af.6.u": "Enregistrement des cartes SIM",
-    "af.6.l": "Opérateurs de réseaux mobiles",
-    "af.7.f": "Identité, état civil et élections",
-    "af.7.u": "Déclaration de naissance, recensement, inscription sur les listes électorales",
-    "af.7.l": "Gouvernements, intégrateurs d'identité numérique",
-    "af.8.f": "Immigration, asile et frontières",
-    "af.8.u": "Demandes de visa et d'asile, enregistrement des réfugiés",
-    "af.8.l": "Autorités d'immigration, consulats, agences pour les réfugiés, prestataires informatiques publics",
-    "af.9.f": "Justice et sécurité publique",
-    "af.9.u": "Plaintes, témoignages, aide juridique",
-    "af.9.l": "Ministères de la justice, police, cabinets d'avocats, ONG d'aide juridique",
-    "af.10.f": "Services publics",
-    "af.10.u": "Démarches administratives, impôts, services municipaux",
-    "af.10.l": "Gouvernements, collectivités locales, fournisseurs d'administration en ligne",
-    "af.11.f": "Aide humanitaire",
-    "af.11.u": "Enregistrement des bénéficiaires, distribution de l'aide",
-    "af.11.l": "Agences des Nations Unies, ONG internationales",
-    "af.12.f": "Recherche et essais cliniques",
-    "af.12.u": "Consentement éclairé par la voix, questionnaires multilingues",
-    "af.12.l": "Laboratoires pharmaceutiques, organisations de recherche sous contrat, instituts d'enquête",
-    "af.13.f": "Agriculture",
-    "af.13.u": "Enquêtes agricoles, coopératives, crédit agricole",
-    "af.13.l": "Agro-industrie, coopératives, programmes de développement",
-    "af.14.f": "Éducation",
-    "af.14.u": "Inscriptions, programmes d'alphabétisation, évaluations orales",
-    "af.14.l": "Ministères de l'éducation, plateformes éducatives",
-    "af.15.f": "Emploi et ressources humaines",
-    "af.15.u": "Recrutement, intégration, travailleurs migrants",
-    "af.15.l": "Agences pour l'emploi, grands employeurs",
-    "af.16.f": "Accessibilité",
-    "af.16.u": "Personnes malvoyantes, personnes âgées ou peu alphabétisées",
-    "af.16.l": "Organisations de personnes handicapées, éditeurs de logiciels, services publics",
-    "af.17.f": "Service client",
-    "af.17.u": "Formulaires et demandes vocaux par téléphone, centres de contact",
-    "af.17.l": "Opérateurs de centres de contact, grandes entreprises",
-    "db.1.f": "Afrique de l'Ouest et centrale (francophone)",
-    "db.1.u": "Femmes des zones urbaines et rurales touchées par les programmes de santé communautaire",
-    "db.1.l": "Ministères de la santé, régimes nationaux d'assurance maladie, ONG de santé maternelle",
-    "db.2.f": "Afrique de l'Ouest (anglophone)",
-    "db.2.u": "Idem, dans les systèmes de santé anglophones",
-    "db.2.l": "Ministères de la santé, programmes de santé maternelle, réseaux de santé privés",
-    "db.3.f": "Afrique de l'Est",
-    "db.3.u": "Idem, avec données et langues régionales",
-    "db.3.l": "Ministères de la santé, programmes de santé régionaux, fondations",
-    "db.4.f": "Afrique australe",
-    "db.4.u": "Idem, avec données et langues régionales",
-    "db.4.l": "Ministères de la santé, systèmes de santé publics et privés",
-    "db.5.f": "Amérique du Nord",
-    "db.5.u": "Femmes d'ascendance africaine et autres femmes mal desservies",
-    "db.5.l": "Systèmes de santé, assureurs, programmes de santé maternelle",
-    "db.6.f": "Europe",
-    "db.6.u": "Femmes d'ascendance africaine et femmes migrantes",
-    "db.6.l": "Hôpitaux, agences de santé publique",
-    "db.7.f": "Amérique latine et Caraïbes",
-    "db.7.u": "Femmes d'ascendance africaine",
-    "db.7.l": "Ministères de la santé, programmes de santé régionaux",
-    "db.8.f": "Autres populations mal desservies",
-    "db.8.u": "Populations sous-représentées dans les données cliniques existantes",
-    "db.8.l": "Systèmes et programmes de santé qui les desservent",
+    "lic.tag": "Options de Licence", "lic.title": "Licences par <em>domaine d'usage et par région</em>",
+    "af.title": "AudioForm : domaines d'usage", "af.intro": "AudioForm peut être licencié séparément dans chacun des domaines d'usage ci-dessous, et dans chaque domaine par région.",
+    "db.title": "Doubai : licences par région", "db.intro": "Doubai couvre un seul domaine, la santé maternelle, et est donc licencié par région. Chaque licence régionale adapte le modèle aux femmes qu'elle dessert.",
+    "th.field": "Domaine d'usage", "th.uses": "Exemples d'usage", "th.lic": "Licenciés types",
+    "th.region": "Région", "th.women": "Femmes concernées", "th.partners": "Partenaires types",
+    "af.1.f": "Soins cliniques", "af.1.u": "Accueil des patients, consultations malgré la barrière linguistique, soutien aux médecins formés à l'étranger", "af.1.l": "Hôpitaux, éditeurs de dossiers médicaux électroniques, plateformes de télésanté",
+    "af.2.f": "Santé communautaire et publique", "af.2.u": "Enquêtes de santé, suivi par les agents de santé communautaires, vaccination, surveillance des maladies", "af.2.l": "Ministères de la santé, plateformes de collecte de données, ONG de santé",
+    "af.3.f": "Assurance maladie et protection sociale", "af.3.u": "Inscription à la couverture santé universelle, remboursements, mutuelles de santé", "af.3.l": "Assureurs santé publics, mutuelles, assureurs santé",
+    "af.4.f": "Banque, microfinance et mobile money", "af.4.u": "Ouverture de compte, vérification d'identité (KYC), demandes de prêt", "af.4.l": "Banques, institutions de microfinance, opérateurs de mobile money",
+    "af.5.f": "Assurance (hors santé)", "af.5.u": "Déclaration de sinistres, assurance agricole", "af.5.l": "Assureurs, réassureurs",
+    "af.6.f": "Télécommunications", "af.6.u": "Enregistrement des cartes SIM", "af.6.l": "Opérateurs de réseaux mobiles",
+    "af.7.f": "Identité, état civil et élections", "af.7.u": "Déclaration de naissance, recensement, inscription sur les listes électorales", "af.7.l": "Gouvernements, intégrateurs d'identité numérique",
+    "af.8.f": "Immigration, asile et frontières", "af.8.u": "Demandes de visa et d'asile, enregistrement des réfugiés", "af.8.l": "Autorités d'immigration, consulats, agences pour les réfugiés, prestataires informatiques publics",
+    "af.9.f": "Justice et sécurité publique", "af.9.u": "Plaintes, témoignages, aide juridique", "af.9.l": "Ministères de la justice, police, cabinets d'avocats, ONG d'aide juridique",
+    "af.10.f": "Services publics", "af.10.u": "Démarches administratives, impôts, services municipaux", "af.10.l": "Gouvernements, collectivités locales, fournisseurs d'administration en ligne",
+    "af.11.f": "Aide humanitaire", "af.11.u": "Enregistrement des bénéficiaires, distribution de l'aide", "af.11.l": "Agences des Nations Unies, ONG internationales",
+    "af.12.f": "Recherche et essais cliniques", "af.12.u": "Consentement éclairé par la voix, questionnaires multilingues", "af.12.l": "Laboratoires pharmaceutiques, organisations de recherche sous contrat, instituts d'enquête",
+    "af.13.f": "Agriculture", "af.13.u": "Enquêtes agricoles, coopératives, crédit agricole", "af.13.l": "Agro-industrie, coopératives, programmes de développement",
+    "af.14.f": "Éducation", "af.14.u": "Inscriptions, programmes d'alphabétisation, évaluations orales", "af.14.l": "Ministères de l'éducation, plateformes éducatives",
+    "af.15.f": "Emploi et ressources humaines", "af.15.u": "Recrutement, intégration, travailleurs migrants", "af.15.l": "Agences pour l'emploi, grands employeurs",
+    "af.16.f": "Accessibilité", "af.16.u": "Personnes malvoyantes, personnes âgées ou peu alphabétisées", "af.16.l": "Organisations de personnes handicapées, éditeurs de logiciels, services publics",
+    "af.17.f": "Service client", "af.17.u": "Formulaires et demandes vocaux par téléphone, centres de contact", "af.17.l": "Opérateurs de centres de contact, grandes entreprises",
+    "db.1.f": "Afrique de l'Ouest et centrale (francophone)", "db.1.u": "Femmes des zones urbaines et rurales touchées par les programmes de santé communautaire", "db.1.l": "Ministères de la santé, régimes nationaux d'assurance maladie, ONG de santé maternelle",
+    "db.2.f": "Afrique de l'Ouest (anglophone)", "db.2.u": "Idem, dans les systèmes de santé anglophones", "db.2.l": "Ministères de la santé, programmes de santé maternelle, réseaux de santé privés",
+    "db.3.f": "Afrique de l'Est", "db.3.u": "Idem, avec données et langues régionales", "db.3.l": "Ministères de la santé, programmes de santé régionaux, fondations",
+    "db.4.f": "Afrique australe", "db.4.u": "Idem, avec données et langues régionales", "db.4.l": "Ministères de la santé, systèmes de santé publics et privés",
+    "db.5.f": "Amérique du Nord", "db.5.u": "Femmes d'ascendance africaine et autres femmes mal desservies", "db.5.l": "Systèmes de santé, assureurs, programmes de santé maternelle",
+    "db.6.f": "Europe", "db.6.u": "Femmes d'ascendance africaine et femmes migrantes", "db.6.l": "Hôpitaux, agences de santé publique",
+    "db.7.f": "Amérique latine et Caraïbes", "db.7.u": "Femmes d'ascendance africaine", "db.7.l": "Ministères de la santé, programmes de santé régionaux",
+    "db.8.f": "Autres populations mal desservies", "db.8.u": "Populations sous-représentées dans les données cliniques existantes", "db.8.l": "Systèmes et programmes de santé qui les desservent",
     "footer.legal": "Les inventions Afrocognis et AVH sont décrites dans l'ouvrage <em>\"The Return of Diaspora Doctors\"</em>. AudioForm et Doubai sont disponibles pour le licensing industriel."
   }
 };
@@ -581,12 +412,10 @@ const obs = new IntersectionObserver(e => {
   e.forEach((en, i) => { if (en.isIntersecting) setTimeout(() => en.target.classList.add('visible'), i * 80); });
 }, { threshold: .08 });
 document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
-
 function toggleMenu() {
   document.getElementById('mobileMenu').classList.toggle('open');
   document.getElementById('mobileOverlay').classList.toggle('open');
 }
-// Fermer le menu quand on clique sur un lien
 document.querySelectorAll('.mobile-menu .nav-link').forEach(link => {
   link.addEventListener('click', toggleMenu);
 });
