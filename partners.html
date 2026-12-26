@@ -101,7 +101,6 @@ footer{background:#0f2218;padding:3rem 3rem 2rem;border-top:1px solid rgba(201,1
 .lic-table td{padding:.9rem 1.2rem;border-top:1px solid var(--border);color:var(--doux);line-height:1.6;vertical-align:top;font-weight:300;}
 .lic-table td.fld{color:var(--vert);font-weight:600;width:24%;}
 .lic-table tr:nth-child(even) td{background:rgba(245,240,232,.45);}
-/* ===== MENU HAMBURGER MOBILE ===== */
 .hamburger{display:none;background:none;border:none;color:var(--or-c);font-size:2rem;cursor:pointer;padding:.4rem;line-height:1;z-index:210;}
 .mobile-menu{position:fixed;top:0;right:-100%;width:280px;height:100vh;background:var(--vert);z-index:300;padding:5rem 2rem 2rem;transition:right .35s ease;box-shadow:-10px 0 40px rgba(0,0,0,.4);overflow-y:auto;}
 .mobile-menu.open{right:0;}
@@ -110,6 +109,9 @@ footer{background:#0f2218;padding:3rem 3rem 2rem;border-top:1px solid rgba(201,1
 .mobile-menu .nav-link.active{color:var(--or-c);font-weight:600;}
 .mobile-overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:250;opacity:0;pointer-events:none;transition:opacity .3s;}
 .mobile-overlay.open{opacity:1;pointer-events:auto;}
+.mobile-lang{display:flex;gap:.6rem;margin-top:1.5rem;padding-top:1rem;border-top:1px solid rgba(201,168,76,.2);}
+.mobile-lang .lang-btn{flex:1;text-align:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);color:rgba(255,255,255,.6);padding:.6rem;border-radius:2rem;font-size:.85rem;}
+.mobile-lang .lang-btn.active{background:var(--or);color:var(--vert);border-color:var(--or);}
 @media(max-width:900px){
 nav{padding:.8rem 1rem;}
 .nav-links{display:none;}
@@ -154,6 +156,10 @@ section{padding:3rem 1.5rem;}
 <a href="partners.html" class="nav-link active" data-i18n="nav.partners">Partners</a>
 <a href="partners.html#licensing" class="nav-link" data-i18n="nav.licensing">Licensing</a>
 <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact Us</a>
+<div class="mobile-lang">
+<button class="lang-btn active" data-lang="en" onclick="setLanguage('en')">EN</button>
+<button class="lang-btn" data-lang="fr" onclick="setLanguage('fr')">FR</button>
+</div>
 </div>
 
 <section class="hero">
@@ -273,7 +279,7 @@ section{padding:3rem 1.5rem;}
 
 <footer>
 <div class="footer-bottom">
-<p class="footer-copy">© 2026 Tresor Health · All rights reserved</p>
+<p class="footer-copy">© 2026 WILSON and Co. · All rights reserved</p>
 <p class="footer-legal" data-i18n="footer.legal">Afrocognis and AVH inventions are described in the book <em>"The Return of Diaspora Doctors"</em>. AudioForm and Doubai are available for industrial licensing.</p>
 </div>
 </footer>

@@ -102,7 +102,6 @@ footer { background: #0f2218; padding: 4rem 3rem 2rem; border-top: 1px solid rgb
 @keyframes fadeUp { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: translateY(0); } }
 .reveal { opacity: 0; transform: translateY(16px); transition: opacity .55s ease, transform .55s ease; }
 .reveal.visible { opacity: 1; transform: translateY(0); }
-/* ===== MENU HAMBURGER MOBILE ===== */
 .hamburger{display:none;background:none;border:none;color:var(--or-c);font-size:2rem;cursor:pointer;padding:.4rem;line-height:1;z-index:210;}
 .mobile-menu{position:fixed;top:0;right:-100%;width:280px;height:100vh;background:var(--vert);z-index:300;padding:5rem 2rem 2rem;transition:right .35s ease;box-shadow:-10px 0 40px rgba(0,0,0,.4);overflow-y:auto;}
 .mobile-menu.open{right:0;}
@@ -111,6 +110,9 @@ footer { background: #0f2218; padding: 4rem 3rem 2rem; border-top: 1px solid rgb
 .mobile-menu .nav-link.active{color:var(--or-c);font-weight:600;}
 .mobile-overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:250;opacity:0;pointer-events:none;transition:opacity .3s;}
 .mobile-overlay.open{opacity:1;pointer-events:auto;}
+.mobile-lang{display:flex;gap:.6rem;margin-top:1.5rem;padding-top:1rem;border-top:1px solid rgba(201,168,76,.2);}
+.mobile-lang .lang-btn{flex:1;text-align:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);color:rgba(255,255,255,.6);padding:.6rem;border-radius:2rem;font-size:.85rem;}
+.mobile-lang .lang-btn.active{background:var(--or);color:var(--vert);border-color:var(--or);}
 @media (max-width: 900px) {
   nav { padding: .8rem 1rem; }
   .nav-links{display:none;}
@@ -155,6 +157,10 @@ footer { background: #0f2218; padding: 4rem 3rem 2rem; border-top: 1px solid rgb
 <a href="bio.html" class="nav-link active" data-i18n="nav.bio">Bio</a>
 <a href="partners.html" class="nav-link" data-i18n="nav.partners">Partners</a>
 <a href="partners.html#contact" class="nav-link" data-i18n="nav.contact">Contact Us</a>
+<div class="mobile-lang">
+<button class="lang-btn active" data-lang="en" onclick="setLanguage('en')">EN</button>
+<button class="lang-btn" data-lang="fr" onclick="setLanguage('fr')">FR</button>
+</div>
 </div>
 
 <section class="hero">
@@ -241,7 +247,7 @@ footer { background: #0f2218; padding: 4rem 3rem 2rem; border-top: 1px solid rgb
 
 <footer>
 <div class="footer-bottom">
-<p class="footer-copy" data-i18n="footer.copy">© 2026 Tresor Health · All rights reserved · Cevito Wilson is the author of <em>"Return of the Diaspora Doctors"</em> (Johns Hopkins University Press).</p>
+<p class="footer-copy" data-i18n="footer.copy">© 2026 WILSON and Co. · Cevito Wilson is the author of <em>"Return of the Diaspora Doctors"</em> (Johns Hopkins University Press).</p>
 <div class="footer-links">
 <a href="index.html" data-i18n="footer.home">Home</a>
 <a href="return-of-diaspora-doctors.html" data-i18n="footer.book">The Book</a>
@@ -274,7 +280,7 @@ const translations = {
     "book.tag": "Publication · Johns Hopkins University Press", "book.title": "\"Return of the Diaspora<br/><em>Doctors\"</em>",
     "book.desc": "The book in which the Afrocognis cognitive inference engine and the AVH hospital virtualization architecture are unveiled — a blueprint for reimagining African healthcare through technology.",
     "book.cta1": "Discover the book", "book.cta2": "Contact the author",
-    "footer.copy": "© 2026 Tresor Health · All rights reserved · Cevito Wilson is the author of <em>\"Return of the Diaspora Doctors\"</em> (Johns Hopkins University Press).",
+    "footer.copy": "© 2026 WILSON and Co. · Cevito Wilson is the author of <em>\"Return of the Diaspora Doctors\"</em> (Johns Hopkins University Press).",
     "footer.home": "Home", "footer.book": "The Book", "footer.bio": "Bio", "footer.contact": "Contact"
   },
   fr: {
@@ -298,7 +304,7 @@ const translations = {
     "book.tag": "Publication · Johns Hopkins University Press", "book.title": "« Return of the Diaspora<br/><em>Doctors »</em>",
     "book.desc": "L'ouvrage dans lequel le moteur d'inférence cognitive Afrocognis et l'architecture de virtualisation hospitalière AVH sont dévoilés — une feuille de route pour réinventer la santé africaine par la technologie.",
     "book.cta1": "Découvrir le livre", "book.cta2": "Contacter l'auteur",
-    "footer.copy": "© 2026 Tresor Health · Tous droits réservés · Cevito Wilson est l'auteur de <em>« Return of the Diaspora Doctors »</em> (Johns Hopkins University Press).",
+    "footer.copy": "© 2026 WILSON and Co. · Cevito Wilson est l'auteur de <em>« Return of the Diaspora Doctors »</em> (Johns Hopkins University Press).",
     "footer.home": "Accueil", "footer.book": "Le Livre", "footer.bio": "Bio", "footer.contact": "Contact"
   }
 };

@@ -87,7 +87,6 @@ footer{background:#0f2218;padding:4rem 3rem 2rem;border-top:1px solid rgba(201,1
 @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
 .reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease;}
 .reveal.visible{opacity:1;transform:translateY(0);}
-/* ===== MENU HAMBURGER MOBILE ===== */
 .hamburger{display:none;background:none;border:none;color:var(--or-c);font-size:2rem;cursor:pointer;padding:.4rem;line-height:1;z-index:210;}
 .mobile-menu{position:fixed;top:0;right:-100%;width:280px;height:100vh;background:var(--vert);z-index:300;padding:5rem 2rem 2rem;transition:right .35s ease;box-shadow:-10px 0 40px rgba(0,0,0,.4);overflow-y:auto;}
 .mobile-menu.open{right:0;}
@@ -96,6 +95,9 @@ footer{background:#0f2218;padding:4rem 3rem 2rem;border-top:1px solid rgba(201,1
 .mobile-menu .nav-link.active{color:var(--or-c);font-weight:600;}
 .mobile-overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:250;opacity:0;pointer-events:none;transition:opacity .3s;}
 .mobile-overlay.open{opacity:1;pointer-events:auto;}
+.mobile-lang{display:flex;gap:.6rem;margin-top:1.5rem;padding-top:1rem;border-top:1px solid rgba(201,168,76,.2);}
+.mobile-lang .lang-btn{flex:1;text-align:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);color:rgba(255,255,255,.6);padding:.6rem;border-radius:2rem;font-size:.85rem;}
+.mobile-lang .lang-btn.active{background:var(--or);color:var(--vert);border-color:var(--or);}
 @media(max-width:900px){
 nav{padding:.8rem 1rem;}
 .nav-links{display:none;}
@@ -147,6 +149,10 @@ section{padding:4rem 1.5rem;}
 <a href="bio.html" class="nav-link" data-i18n="nav.bio">Bio</a>
 <a href="partners.html" class="nav-link" data-i18n="nav.partners">Partners</a>
 <a href="partners.html#contact" class="nav-link" data-i18n="nav.contact">Contact Us</a>
+<div class="mobile-lang">
+<button class="lang-btn active" data-lang="en" onclick="setLanguage('en')">EN</button>
+<button class="lang-btn" data-lang="fr" onclick="setLanguage('fr')">FR</button>
+</div>
 </div>
 
 <section class="hero">
@@ -221,7 +227,7 @@ section{padding:4rem 1.5rem;}
 
 <footer>
 <div class="footer-bottom">
-<p class="footer-copy" data-i18n="footer.copy">© 2026 Tresor Health · All rights reserved · Afrocognis and AVH inventions are described in the book <em>"The Return of Diaspora Doctors"</em>.</p>
+<p class="footer-copy" data-i18n="footer.copy">© 2026 WILSON and Co. · Afrocognis and AVH inventions are described in the book <em>"The Return of Diaspora Doctors"</em>.</p>
 </div>
 </footer>
 
@@ -247,7 +253,7 @@ const translations = {
     "doubai.badge": "Natively integrates AudioForm technology",
     "doubai.desc": "An AI-powered predictive platform for maternal and infant health, using transfer learning and contextual adaptation to forecast risks and optimize referrals. <strong>It natively integrates AudioForm technology</strong>, allowing caregivers to enter clinical data and receive voice alerts even in low-connectivity areas.",
     "doubai.f1": "Transfer learning from global to African datasets", "doubai.f2": "Contextual adaptation (distance, surgical capacity, access)", "doubai.f3": "Cesarean risk prediction (0–100%) & urgency levels", "doubai.f4": "Offline voice input & alerts via integrated AudioForm",
-    "footer.copy": "© 2026 Tresor Health · All rights reserved · Afrocognis and AVH inventions are described in the book <em>\"The Return of Diaspora Doctors\"</em>."
+    "footer.copy": "© 2026 WILSON and Co. · Afrocognis and AVH inventions are described in the book <em>\"The Return of Diaspora Doctors\"</em>."
   },
   fr: {
     "nav.inventions": "Inventions", "nav.publications": "Publications", "nav.bio": "Bio", "nav.partners": "Partenaires", "nav.contact": "Nous Contacter",
@@ -269,7 +275,7 @@ const translations = {
     "doubai.badge": "Intègre nativement la technologie AudioForm",
     "doubai.desc": "Plateforme prédictive IA pour la santé maternelle et infantile, utilisant le transfer learning et l'adaptation contextuelle pour prédire les risques et optimiser les orientations. <strong>Elle intègre nativement la technologie AudioForm</strong>, permettant aux soignants de saisir les données cliniques et de recevoir des alertes vocales même en zone à faible connectivité.",
     "doubai.f1": "Transfert d'apprentissage des données globales vers africaines", "doubai.f2": "Adaptation contextuelle (distance, capacité chirurgicale, accès)", "doubai.f3": "Prédiction du risque de césarienne (0–100%) & niveaux d'urgence", "doubai.f4": "Saisie et alertes vocales hors-ligne via AudioForm intégré",
-    "footer.copy": "© 2026 Tresor Health · Tous droits réservés · Les inventions Afrocognis et AVH sont décrites dans l'ouvrage <em>\"The Return of Diaspora Doctors\"</em>."
+    "footer.copy": "© 2026 WILSON and Co. · Les inventions Afrocognis et AVH sont décrites dans l'ouvrage <em>\"The Return of Diaspora Doctors\"</em>."
   }
 };
 let currentLang = 'en';
