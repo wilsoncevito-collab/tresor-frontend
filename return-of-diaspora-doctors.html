@@ -114,12 +114,15 @@ h2 em{font-style:italic;color:var(--vert-c);}
 .form-success .check-icon{width:70px;height:70px;background:var(--vert-c);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:2rem;margin:0 auto 1.2rem;}
 .form-success h3{font-family:'Cormorant Garamond',serif;font-size:1.8rem;color:var(--vert);margin-bottom:.8rem;}
 .form-success p{color:var(--doux);line-height:1.7;font-size:.95rem;}
-footer{background:#0f2218;padding:4rem 3rem 2rem;border-top:1px solid rgba(201,168,76,.12);}
-.footer-bottom{border-top:1px solid rgba(255,255,255,.06);padding-top:1.4rem;display:flex;align-items:center;justify-content:space-between;max-width:1100px;margin:0 auto;}
-.footer-copy{font-size:.72rem;color:rgba(255,255,255,.22);font-weight:300;}
-.footer-links{display:flex;gap:1.4rem;}
-.footer-links a{font-size:.72rem;color:rgba(255,255,255,.4);text-decoration:none;transition:color .3s;}
-.footer-links a:hover{color:var(--or-c);}
+footer{background:#0f2218;padding:3rem 3rem 2rem;border-top:1px solid rgba(201,168,76,.12);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.06);padding-top:1.4rem;display:flex;align-items:center;justify-content:space-between;max-width:1100px;margin:0 auto;flex-wrap:wrap;gap:1rem;}
+.footer-copy{font-size:.72rem;color:rgba(255,255,255,.4);font-weight:300;}
+.footer-social{display:flex;gap:1rem;align-items:center;}
+.footer-social a{color:rgba(255,255,255,.5);transition:color .3s;display:flex;}
+.footer-social a:hover{color:var(--or-c);}
+.footer-legal{max-width:1100px;margin:1rem auto 0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.04);text-align:center;}
+.footer-legal a{font-size:.72rem;color:rgba(255,255,255,.35);text-decoration:none;margin:0 .5rem;transition:color .3s;}
+.footer-legal a:hover{color:var(--or-c);}
 @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
 .reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease;}
 .reveal.visible{opacity:1;transform:translateY(0);}
@@ -134,6 +137,16 @@ footer{background:#0f2218;padding:4rem 3rem 2rem;border-top:1px solid rgba(201,1
 .mobile-lang{display:flex;gap:.6rem;margin-top:1.5rem;padding-top:1rem;border-top:1px solid rgba(201,168,76,.2);}
 .mobile-lang .lang-btn{flex:1;text-align:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);color:rgba(255,255,255,.6);padding:.6rem;border-radius:2rem;font-size:.85rem;}
 .mobile-lang .lang-btn.active{background:var(--or);color:var(--vert);border-color:var(--or);}
+.cookie-banner{position:fixed;bottom:0;left:0;right:0;background:var(--vert);color:#fff;padding:1.2rem 2rem;z-index:500;box-shadow:0 -4px 20px rgba(0,0,0,.3);transform:translateY(100%);transition:transform .4s ease;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;}
+.cookie-banner.show{transform:translateY(0);}
+.cookie-banner p{font-size:.88rem;color:rgba(255,255,255,.9);margin:0;flex:1;min-width:250px;}
+.cookie-banner p a{color:var(--or-c);text-decoration:underline;}
+.cookie-btns{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cookie-btn{padding:.6rem 1.2rem;border-radius:2rem;font-size:.82rem;font-weight:600;cursor:pointer;border:none;font-family:'DM Sans',sans-serif;transition:all .3s;}
+.cookie-accept{background:var(--or);color:var(--vert);}
+.cookie-accept:hover{background:var(--or-c);}
+.cookie-refuse{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.3);}
+.cookie-refuse:hover{border-color:var(--or-c);color:var(--or-c);}
 @media(max-width:900px){
 nav{padding:.8rem 1rem;}
 .nav-links{display:none;}
@@ -147,7 +160,9 @@ section{padding:4rem 1.5rem;}
 .paradigm-grid,.inst-grid{grid-template-columns:1fr;}
 .form-row{grid-template-columns:1fr;}
 .signup-form{padding:1.8rem;}
-.footer-bottom{flex-direction:column;gap:1rem;text-align:center;}
+.footer-bottom{flex-direction:column;text-align:center;}
+.footer-legal{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;}
+.cookie-banner{flex-direction:column;text-align:center;padding:1rem;}
 }
 </style>
 <script type="application/ld+json">
@@ -327,15 +342,34 @@ section{padding:4rem 1.5rem;}
 
 <footer>
 <div class="footer-bottom">
-<p class="footer-copy" data-i18n="footer.copy">© 2026 WILSON and Co. · Cevito Wilson · All rights reserved.</p>
-<div class="footer-links">
-<a href="index.html" data-i18n="footer.home">Home</a>
-<a href="return-of-diaspora-doctors.html" data-i18n="footer.book">The Book</a>
-<a href="bio.html" data-i18n="footer.bio">Bio</a>
-<a href="partners.html#contact" data-i18n="footer.contact">Contact</a>
+<p class="footer-copy" data-i18n="footer.copy">© 2026 WILSON and Co. · All rights reserved</p>
+<div class="footer-social">
+<a href="https://x.com/" target="_blank" rel="noopener" aria-label="X (Twitter)">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+</a>
+<a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Meta (Facebook)">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+</a>
+<a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.063 2.063 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+</a>
 </div>
+</div>
+<div class="footer-legal">
+<a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a> ·
+<a href="terms.html" data-i18n="footer.terms">Terms of Use</a> ·
+<a href="cookies.html" data-i18n="footer.cookies">Cookie Policy</a> ·
+<a href="legal.html" data-i18n="footer.legal">Legal Notice</a>
 </div>
 </footer>
+
+<div class="cookie-banner" id="cookieBanner">
+<p data-i18n="cookie.text">We use essential cookies to ensure the proper functioning of the site. By continuing, you accept their use. <a href="cookies.html" data-i18n="cookie.more">Learn more</a></p>
+<div class="cookie-btns">
+<button class="cookie-btn cookie-accept" onclick="acceptCookies()" data-i18n="cookie.accept">Accept</button>
+<button class="cookie-btn cookie-refuse" onclick="refuseCookies()" data-i18n="cookie.refuse">Refuse</button>
+</div>
+</div>
 
 <script>
 const translations = {
@@ -382,8 +416,10 @@ const translations = {
     "form.sending": "Sending…", "form.error": "Something went wrong. Please try again or write directly to wilsoncevito@tresor-health.com",
     "form.success_title": "You're on the list!", "form.success_text": "Thank you for your interest. You will receive the 5-Page Return Readiness Checklist shortly at the email address you provided.",
     "form.download_btn": "📥 Download your Checklist (PDF)", "form.success_email": "A confirmation has also been sent to your email.",
-    "footer.copy": "© 2026 WILSON and Co. · Cevito Wilson · All rights reserved.",
-    "footer.home": "Home", "footer.book": "The Book", "footer.bio": "Bio", "footer.contact": "Contact"
+    "footer.copy": "© 2026 WILSON and Co. · All rights reserved",
+    "footer.privacy": "Privacy Policy", "footer.terms": "Terms of Use", "footer.cookies": "Cookie Policy", "footer.legal": "Legal Notice",
+    "cookie.text": "We use essential cookies to ensure the proper functioning of the site. By continuing, you accept their use. <a href='cookies.html'>Learn more</a>",
+    "cookie.accept": "Accept", "cookie.refuse": "Refuse", "cookie.more": "Learn more"
   },
   fr: {
     "nav.inventions": "Inventions", "nav.publications": "Publications", "nav.bio": "Bio", "nav.partners": "Partenaires", "nav.contact": "Nous Contacter",
@@ -428,8 +464,10 @@ const translations = {
     "form.sending": "Envoi en cours…", "form.error": "Une erreur est survenue. Veuillez réessayer ou écrire directement à wilsoncevito@tresor-health.com",
     "form.success_title": "Vous êtes sur la liste !", "form.success_text": "Merci pour votre intérêt. Vous recevrez sous peu la Checklist de Préparation au Retour (5 pages) à l'adresse email indiquée.",
     "form.download_btn": "📥 Télécharger votre Checklist (PDF)", "form.success_email": "Une confirmation a également été envoyée à votre email.",
-    "footer.copy": "© 2026 WILSON and Co. · Cevito Wilson · Tous droits réservés.",
-    "footer.home": "Accueil", "footer.book": "Le Livre", "footer.bio": "Bio", "footer.contact": "Contact"
+    "footer.copy": "© 2026 WILSON and Co. · Tous droits réservés",
+    "footer.privacy": "Confidentialité", "footer.terms": "CGU", "footer.cookies": "Cookies", "footer.legal": "Mentions légales",
+    "cookie.text": "Nous utilisons des cookies essentiels pour assurer le bon fonctionnement du site. En continuant, vous acceptez leur utilisation. <a href='cookies.html'>En savoir plus</a>",
+    "cookie.accept": "Accepter", "cookie.refuse": "Refuser", "cookie.more": "En savoir plus"
   }
 };
 let currentLang = 'en';
@@ -480,6 +518,23 @@ function toggleMenu() {
 document.querySelectorAll('.mobile-menu .nav-link').forEach(link => {
   link.addEventListener('click', toggleMenu);
 });
+function showCookieBanner() {
+  if (!localStorage.getItem('cookie_consent')) {
+    setTimeout(() => {
+      const banner = document.getElementById('cookieBanner');
+      if (banner) banner.classList.add('show');
+    }, 1000);
+  }
+}
+function acceptCookies() {
+  localStorage.setItem('cookie_consent', 'accepted');
+  document.getElementById('cookieBanner').classList.remove('show');
+}
+function refuseCookies() {
+  localStorage.setItem('cookie_consent', 'refused');
+  document.getElementById('cookieBanner').classList.remove('show');
+}
+document.addEventListener('DOMContentLoaded', showCookieBanner);
 </script>
 </body>
 </html>
